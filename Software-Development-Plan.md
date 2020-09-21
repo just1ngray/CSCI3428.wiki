@@ -37,7 +37,7 @@ The severity of each risk is measured using these keywords: _Catastrophic_, _Sev
 
 #### Linear Development Delays _(Justin)_
 2. Meeting deadlines can be difficult. Especially when they're artificially created by yourself or other group-members. Sometimes, one piece of the application will need to be finished before another can get started; causing a group-member to wait for another. _Probability: 95%_
-3. Group-members may become frustrated at each other, and contributors closer to the deadline will have less time to complete their tasks. Significance: _Severe_
+3. Group-members may become frustrated at each other, and contributors closer to the deadline will have less time to complete their tasks. _Significance: Severe_
 4. * Group-members working on a linear task can coordinate their development using the same mock-data such that each contributor will either use or generate this data given a specific input. _(Probability and Impact mitigation)_
    * Early deadlines should be set starting for linear tasks. _(Probability mitigation)_
    * Contributors will ask for help and/or notify others when they're running behind schedule. The designated monitor may also check-in on their development progress. _(Impact mitigation)_
