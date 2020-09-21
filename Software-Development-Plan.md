@@ -10,7 +10,7 @@ Tree of organization personnel
 # Proposed Standards, Procedures, Techniques, and Tools
 What standards and procedures should be followed
 
-### Code Branching
+#### Code Branching
 * `master` branch will contain the most up-to-date and **working** version of the code
 * `development` branch will contain the next version of our application
 * `master` and `development` branches cannot be pushed directly. Any commits must first: be made to a separate branch, then pull requested. Pull requests to these protected branches must be code reviewed by at least `1` other contributor. Do not approve a pull request without a detailed code-review.
@@ -26,8 +26,22 @@ The top 10 risks by probability. Each risk should have:<br />
 3. Impact on the project if the risk occurs, plus a scale of significance (i.e. catastrophic)<br />
 4. Mitigation strategies. Each strategy should describe if it helps decrease probability or impact<br />
 
-### Running out of time between prototypes
-2. Autism NS (client) may request too many changes and/or new features to be completed by our next meeting. Probability: 90%
-3. Autism NS (client) may become frustrated that changes and/or new features are incomplete. Impact rating: Catastrophic
-4. * Impact Mitigation: Warn client before they request more features that the workload is already too high.
-   * Impact Mitigation: Create a non-functional version of the software to demo, then implement real functionality later.
+The severity of each risk is measured using these keywords: _Catastrophic_, _Severe_, _Substantial_, _Moderate_, _Minor_
+
+#### Overdeveloped Software _(Justin)_
+2. Autism NS wants this software to be like Outlook email, but more simple. We may have to remove (requested and/or non-requested) features from the application to improve simplicity. _Probability: 80%_
+3. Wasted development time on the features, significant time to properly remove the feature from the application. _Significance: Minor_
+4. * During meetings, clarify exactly how each feature should be simplified and implemented. _(Probability mitigation)_
+   * Code reviews should test any new components before merging to ensure they're easy to use. _(Probability mitigation)_
+   * The application should be developed in different clear-cut sections such that it's easy to remove one section without affecting another. _(Impact mitigation)_
+
+#### Linear Development Delays _(Justin)_
+2. Meeting deadlines can be difficult. Especially when they're artificially created by yourself or other group-members. Sometimes, one piece of the application will need to be finished before another can get started; causing a group-member to wait for another. _Probability: 95%_
+3. Group-members may become frustrated at each other, and contributors closer to the deadline will have less time to complete their tasks. Significance: _Severe_
+4. * Group-members working on a linear task can coordinate their development using the same mock-data such that each contributor will either use or generate this data given a specific input. _(Probability and Impact mitigation)_
+   * Early deadlines should be set starting for linear tasks. _(Probability mitigation)_
+   * Contributors will ask for help and/or notify others when they're running behind schedule. The designated monitor may also check-in on their development progress. _(Impact mitigation)_
+
+
+
+
