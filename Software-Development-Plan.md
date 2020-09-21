@@ -42,6 +42,19 @@ The severity of each risk is measured using these keywords: _Catastrophic_, _Sev
    * Early deadlines should be set starting for linear tasks. _(Probability mitigation)_
    * Contributors will ask for help and/or notify others when they're running behind schedule. The designated monitor may also check-in on their development progress. _(Impact mitigation)_
 
+#### Poor Management of Tasks _(Nicholas)_
+2. Group members may have completed their tasks and be idle. At the same time others have not completed their tasks or are falling behind._Probability: 90%_
+3. Wasted time waiting for other members to catch up. Lost development time from idle group members. _Significance: Minor_
+4. * Components of code should be weighed in cost (time), as well as difficulty to ensure tasks are fairly distributed. _(Probability mitigation)_
+   * Tasks should be distributed while keeping the strengths of each group member in mind. _(Probability mitigation)_
+   * Idle group members should take it upon themselves to reach out to help mitigate time loss. _(Impact mitigation)_
+
+#### Over-distribution of Code Base _(Nicholas)_
+2. The combination of multiple users code can cause issues and delays in development due to code related errors that arise. _Probability: 95%_
+3. Time delays caused by fixing the issues and testing the fix that was applied. _Significance: Moderate_
+4. * Components of project should be split so that there are not too many group members working on one thing. _(Probability mitigation)_
+   * Good communication between group members can greatly reduce issues like this from occurring. _(Probability mitigation)_
+   * Using platforms like (GitHub) and (VS Code Live Share) makes changes easier to track and allows for smoother identification of issues. _(Impact mitigation)_
 
 
 
