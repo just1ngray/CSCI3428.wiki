@@ -43,7 +43,7 @@ The severity of each risk is measured using these keywords: _Catastrophic_, _Sev
    * Contributors will ask for help and/or notify others when they're running behind schedule. The designated monitor may also check-in on their development progress. _(Impact mitigation)_
 
 #### Poor Management of Tasks _(Nicholas)_
-2. Group members may have completed their tasks and be idle. At the same time others have not completed their tasks or are falling behind._Probability: 90%_
+2. Group members may have completed their tasks and be idle. At the same time others have not completed their tasks or are falling behind. _Probability: 90%_
 3. Wasted time waiting for other members to catch up. Lost development time from idle group members. _Significance: Minor_
 4. * Components of code should be weighed in cost (time), as well as difficulty to ensure tasks are fairly distributed. _(Probability mitigation)_
    * Tasks should be distributed while keeping the strengths of each group member in mind. _(Probability mitigation)_
