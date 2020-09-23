@@ -75,3 +75,16 @@ The severity of each risk is measured using these keywords: _Catastrophic_, _Sev
 4. * Study the law properly of the country/place where software is being used _(Impact mitigation)_
    * If possible, consult with the tech lawyer. _(Impact mitigation)_
    * Let users know what data are being collected _(Impact mitigation)_
+
+#### Malfunctioning or Damaged Hardware _(Tiffany)_
+2. Group members may be using older technology to complete their tasks. Older hardware is more likely to fail. _Probability: 60%_
+3. A failing hard drive could mean lost information. Failing hardware could also lead to an inability to complete tasks. _Significance: Severe_
+4. * Ensure all code is backed up at all times on GitHub (_Impact mitigation_)
+   * Ensure each group member has backup technology (_Probability mitigation_)
+
+#### Unknown Objectives _(Tiffany)_
+2. Group members may not understand certain parts of the software, or may not be sure of what is expected of them _Probability: 75%_
+3. Loss of development due to uncertainty. Members may lose morale. _Significance: Minor_
+4. * Encourage members to ask as many questions as needed (_Probability mitigation_)
+   * Produce adequate explanations during the entirety of the project (_Probability mitigation_)
+   * Ensure the monitor understands each part of the project thoroughly so if an issue occurs, they can provide adequate explanations for struggling group members (_Impact mitigation_)
