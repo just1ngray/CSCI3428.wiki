@@ -63,3 +63,8 @@ The severity of each risk is measured using these keywords: _Catastrophic_, _Sev
    * Professional communication practices like comments in code as well as frequent reporting of progress will make the transfer of work easier. _(Impact mitigation)_
    * Any critical components of the software should be understood by all group members, and completed as early as possible. _(Impact mitigation)_
 
+#### Introduction of new software/hardware/resources _(Bivash)_
+2. Members might have to learn to use new technology. For example: (Google Cloud, Amazon Aws, maybe new framework etc) time_Probability: 25%_
+3. Might delay the project. _Significance: Minor_
+4. * If we tell all the members of a team about the technologies they need to know for the project as early as possible, they can prepare themselves accordingly _(Impact mitigation)_
+* Tutoring/Mentoring sessions for the new developers by the experienced ones
