@@ -67,4 +67,11 @@ The severity of each risk is measured using these keywords: _Catastrophic_, _Sev
 2. Members might have to learn to use new technology. For example: (Google Cloud, Amazon Aws, maybe new framework etc) time_Probability: 25%_
 3. Might delay the project. _Significance: Minor_
 4. * If we tell all the members of a team about the technologies they need to know for the project as early as possible, they can prepare themselves accordingly _(Impact mitigation)_
-* Tutoring/Mentoring sessions for the new developers by the experienced ones
+   * Tutoring/Mentoring sessions for the new developers by the experienced ones _(Impact mitigation)_
+
+#### Ethical Risk _(Bivash)_   (I don't know even this fits here or not. Just throwing what is in mind)
+2. We might collect some information which we are not supposed to (Maybe tracking user device activity without permission). time_Probability: ?? %_
+3. Might cause trouble with the law. Or Maybe business shutdown _Significance: Major_
+4. * Study the law properly of the country/place where software is being used _(Impact mitigation)_
+   * If possible, consult with the tech lawyer. _(Impact mitigation)_
+   * Let users know what data are being collected _(Impact mitigation)_
