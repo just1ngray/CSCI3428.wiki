@@ -88,3 +88,11 @@ The severity of each risk is measured using these keywords: _Catastrophic_, _Sev
 4. * Encourage members to ask as many questions as needed (_Probability mitigation_)
    * Produce adequate explanations during the entirety of the project (_Probability mitigation_)
    * Ensure the monitor understands each part of the project thoroughly so if an issue occurs, they can provide adequate explanations for struggling group members (_Impact mitigation_)
+
+#### Unexpected Risks _(Jay)_ (Just a thought)
+
+2. There may arise certain risks that are not expected. _Probability: 30%_
+3. May result in loss of development and time, delay in the project, ... (anything) 
+   _Significance: Minor - Catastrophic_
+4. * Should work on the project keeping all risks and their probability mitigation in mind in order to avoid as many risks as we can. _(Impact mitigation)_
+
