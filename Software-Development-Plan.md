@@ -94,5 +94,5 @@ The severity of each risk is measured using these keywords: _Catastrophic_, _Sev
 2. There may arise certain risks that are not expected. _Probability: 30%_
 3. May result in loss of development and time, delay in the project, ... (anything) 
    _Significance: Minor - Catastrophic_
-4. * Should work on the project keeping all risks and their probability mitigation in mind in order to avoid as many risks as we can. _(Impact mitigation)_
+4. * Should work on the project keeping all risks and their probability mitigation in mind in order to avoid as many risks as we can. _(Probability mitigation)_
 
