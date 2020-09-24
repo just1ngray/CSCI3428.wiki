@@ -103,3 +103,9 @@ The severity of each risk is measured using these keywords: _Catastrophic_, _Sev
 4. * Early completion of coding tasks. _(Probability mitigation)
    * Helping teammates when stuck in order to keep things moving. _(Probability mitigation)_
    * Take measures above(probability mitigations) so that it's not the same case for the next phase of the project. (Impact mitigation)
+
+#### Inadequate Risk Management _(Jay)_ _(It's almost the same as Unexpected Risks, anyways...)_
+
+.2 As we have a limited number of risks in our RMP, there may be risks that are not thought of. _Probabilty:50%_
+3. Will have to invest time to think about impact mitigations on the spot. _Significance: Minor-Catastrophic_
+4. * Be ahead in time so that we do not have to hesitate to give it the time it needs when something like this comes up. _(Impact mitigation)_
