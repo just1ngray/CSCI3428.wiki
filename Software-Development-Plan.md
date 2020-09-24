@@ -57,7 +57,7 @@ The severity of each risk is measured using these keywords: _Catastrophic_, _Sev
    * Using platforms like (GitHub) and (VS Code Live Share) makes changes easier to track and allows for smoother identification of issues. _(Impact mitigation)_
 
 #### Loss of Group Members _(Nicholas)_
-2. A member of the group may become ill, or unable to work on the project due to external factors for an indeterminate amount of time_Probability: 30%_
+2. A member of the group may become ill, or unable to work on the project due to external factors for an indeterminate amount of time. _Probability: 30%_
 3. Delays in entire timeline of project, due to redistribution of tasks and more work per group member. _Significance: Severe_
 4. * Ensure all components of code, in progress or otherwise are saved in a place accessible by all group members _(Impact mitigation)_
    * Professional communication practices like comments in code as well as frequent reporting of progress will make the transfer of work easier. _(Impact mitigation)_
