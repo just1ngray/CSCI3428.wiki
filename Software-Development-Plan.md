@@ -96,3 +96,10 @@ The severity of each risk is measured using these keywords: _Catastrophic_, _Sev
    _Significance: Minor - Catastrophic_
 4. * Should work on the project keeping all risks and their probability mitigation in mind in order to avoid as many risks as we can. _(Probability mitigation)_
 
+#### Testing Interval Gets Shrinked _(Jay)_
+
+2. With the issues discussed above occurring, it is likely that we would experience a decreased time to test the features of the software. _Probability: 70%_
+3. It may end up in a delay in project submission and other risks like Unknown Objectives and Over-distribution of the codebase. (mentioned above) _Significance: Substantial_  
+4. * Early completion of coding tasks. _(Probability mitigation)
+   * Helping teammates when stuck in order to keep things moving. _(Probability mitigation)_
+   * Take measures above(probability mitigations) so that it's not the same case for the next phase of the project. (Impact mitigation)
