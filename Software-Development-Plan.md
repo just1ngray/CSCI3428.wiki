@@ -27,7 +27,7 @@ Justin | Leader
 Tiffany | Monitor
 Nicholas | Front-end lead
 Bivash | Machine Learning lead
-Jay | ...
+Jay | Developer
 Nikhil | ...
 
 # Proposed Standards, Procedures, Techniques, and Tools
