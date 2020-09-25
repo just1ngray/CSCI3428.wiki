@@ -90,14 +90,12 @@ The severity of each risk is measured using these keywords: _Catastrophic_, _Sev
    * Ensure the monitor understands each part of the project thoroughly so if an issue occurs, they can provide adequate explanations for struggling group members (_Impact mitigation_)
 
 #### Unexpected Risks _(Jay)_ (Just a thought)
-
 2. There may arise certain risks that are not expected. _Probability: 30%_
 3. May result in loss of development and time, delay in the project, ... (anything) 
    _Significance: Minor - Catastrophic_
 4. * Should work on the project keeping all risks and their probability mitigation in mind in order to avoid as many risks as we can. _(Probability mitigation)_
 
 #### Testing Interval Gets Shrinked _(Jay)_
-
 2. With the issues discussed above occurring, it is likely that we would experience a decreased time to test the features of the software. _Probability: 70%_
 3. It may end up in a delay in project submission and other risks like Unknown Objectives and Over-distribution of the codebase. (mentioned above) _Significance: Substantial_  
 4. * Early completion of coding tasks. _(Probability mitigation)
@@ -105,7 +103,18 @@ The severity of each risk is measured using these keywords: _Catastrophic_, _Sev
    * Take measures above(probability mitigations) so that it's not the same case for the next phase of the project. (Impact mitigation)
 
 #### Inadequate Risk Management _(Jay)_ _(It's almost the same as Unexpected Risks, anyways...)_
-
 2. As we have a limited number of risks in our RMP, there may be risks that are not thought of. _Probabilty:50%_
 3. Will have to invest time to think about impact mitigations on the spot. _Significance: Minor-Catastrophic_
 4. * Be ahead in time so that we do not have to hesitate to give it the time it needs when something like this comes up. _(Impact mitigation)_
+
+#### Server Sustainability/Cookies Alert Or Specification (Nikhil)
+2. Data Stored or surf should be secure for ex: HTTP cookies. (Probability 70%)
+3. Conflicting Priorities or lack of clarity in responsibilities. (Significance: Severe) 
+4. * On initial phase of project, requirements might conflict. for ex: roles or specification might be unclear or incomplete. (Probability mitigation)
+   * Ensure you have resources where team members can collaborate and share knowledge. (Significance: Catastrophic)
+ 
+#### Unavoidable Risk/Issues (Nikhil)
+2. Changes in **Government Policy**:It is vital that Autism NS focus on strategic planning to mitigate such risks.(Probability 50%)
+3. Reduce the functionality of the software to compensate for the business budget. (Significance: Minor)
+4. * **Task Managing** that group member have significant time to deliver the expectation of the client on actual time. (Impact Moderate)
+   *  Issues that are not identified earlier can create a last-minute hurdle to meeting deadlines. (Probability mitigation)
