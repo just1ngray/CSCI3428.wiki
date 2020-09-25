@@ -19,7 +19,16 @@ Tasks, resources, time it should take (todo: Gantt Chart)
 * The new features not yet implemented with very brief descriptions
 
 # Team Organization
-Tree of organization personnel
+Tree of organization personnel - todo: convert to graph. For now, add or modify your role where appropriate!  
+
+Name | Role
+---|---
+Justin | Leader
+Tiffany | Monitor
+Nicholas | Front-end lead
+Bivash | ...
+Jay | ...
+Nikhil | ...
 
 # Proposed Standards, Procedures, Techniques, and Tools
 What standards and procedures should be followed
