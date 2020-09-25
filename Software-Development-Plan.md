@@ -2,7 +2,21 @@
 What is in this document
 
 # Schedule
-Tasks, resources, time it should take
+Tasks, resources, time it should take (todo: Gantt Chart)  
+1. Sept 30: Group leader to submit project status report (Brightspace)
+2. Oct 5: Software Development Plan
+2. Oct 7: Group leader to submit project status report (Brightspace) & Next prototype ready to present
+3. Oct 21: Group leader to submit project status report (Brightspace) & Next prototype ready to present
+4. Oct 28: Group leader to submit project status report (Brightspace) & Next prototype ready to present & Top Level Design Document
+5. Nov 16: Software Requirements Specification (10%) & Software Validation Test Procedure (5%)
+6. Dec 9: Automated Test Software and Results (10%) & Finished Project (40%) & Installation and Maintenance Manual (10%) & Reflective Summary (10%)
+
+#### Project Status Report (Justin & Tiffany)
+* The operational state of the software
+* The URL of the software
+* The software username and password
+* The new features implemented with very brief descriptions
+* The new features not yet implemented with very brief descriptions
 
 # Team Organization
 Tree of organization personnel
