@@ -27,7 +27,7 @@ Justin | Leader
 Tiffany | Monitor
 Nicholas | Front-end lead
 Bivash | Front-end Developer OR (Open to any position that suits our project)
-Jay | Developer
+Jay | Developer / QA
 Nikhil | ...
 Developer/Quality Assurance positions open :)
 
