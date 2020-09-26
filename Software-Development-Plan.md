@@ -48,8 +48,9 @@ What standards and procedures should be followed
 * Software Validation Test Procedure
 * Installation and Maintenance Manual
 * Documented Source Code
-  Apart from this, I remember the professor mentioning we could also include which point we tailored (based on his slides).<br />
-
+*
+* Apart from this, I remember the professor mentioning we could also include which point we tailored (based on his slides).
+*
 * Can link to proposed standards, procedures, techniques, and tools
 
 # Risk Management Plan
