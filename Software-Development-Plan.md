@@ -26,7 +26,7 @@ Name | Role
 Justin | Leader
 Tiffany | Monitor
 Nicholas | Front-end lead
-Bivash | Machine Learning lead
+Bivash | Front-end Developer OR (Open to any position that suits our project)
 Jay | Developer
 Nikhil | ...
 Developer/Quality Assurance positions open :)
