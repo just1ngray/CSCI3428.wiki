@@ -29,6 +29,7 @@ Nicholas | Front-end lead
 Bivash | Machine Learning lead
 Jay | Developer
 Nikhil | ...
+Developer/Quality Assurance positions open :)
 
 # Proposed Standards, Procedures, Techniques, and Tools
 What standards and procedures should be followed
