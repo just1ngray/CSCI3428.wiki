@@ -40,7 +40,7 @@ What standards and procedures should be followed
 * `master` and `development` branches cannot be pushed directly. Any commits must first: be made to a separate branch, then pull requested. Pull requests to these protected branches must be code reviewed by at least `1` other contributor. Do not approve a pull request without a detailed code-review.
 
 # Documentation Plan
-* Lists all the documentation for the project<br />
+* **Lists all the documentation for the project<br />**
 
 * Software Development Plan
 * Software Requirements Specification
@@ -48,10 +48,8 @@ What standards and procedures should be followed
 * Software Validation Test Procedure
 * Installation and Maintenance Manual
 * Documented Source Code
-*
-* Apart from this, I remember the professor mentioning we could also include which point we tailored (based on his slides).
-*
-* Can link to proposed standards, procedures, techniques, and tools
+* **Apart from this, I remember the professor mentioning we could also include which point we tailored (based on his slides).**
+* **Can link to proposed standards, procedures, techniques, and tools**
 
 # Risk Management Plan
 The top 10 risks by probability. Each risk should have:<br />
@@ -103,13 +101,18 @@ The severity of each risk is measured using these keywords: _Catastrophic_, _Sev
 4. * If we tell all the members of a team about the technologies they need to know for the project as early as possible, they can prepare themselves accordingly _(Impact mitigation)_
    * Tutoring/Mentoring sessions for the new developers by the experienced ones _(Impact mitigation)_
 
-#### Ethical Risk _(Bivash)_   (I don't know even this fits here or not. Just throwing what is in mind)
-2. We might collect some information which we are not supposed to (Maybe tracking user device activity without permission). time_Probability: ?? %_
+#### Ethical Risk _(Bivash)_
+2. We might collect some information which we are not supposed to (Maybe tracking user device activity without permission). time_Probability: 20 %_
 3. Might cause trouble with the law. Or Maybe business shutdown _Significance: Major_
-4. * Study the law properly of the country/place where software is being used _(Impact mitigation)_
+4. * Study the law properly of the country/place where software is being used _(Probability mitigation)_
    * If possible, consult with the tech lawyer. _(Impact mitigation)_
-   * Let users know what data are being collected _(Impact mitigation)_
+   * Let users know what data are being collected _(Probability mitigation)_
 
+#### Inefficiencies related to Online Collaboration _(Bivash)_ (This one is from the Professor Slide, but I felt it's an important one)
+2. Some members might have difficulty while working entirely online. time_Probability: 70%_
+3. Missed deadline for the documentation and code as well as the confusion over the responsibility. _Significance: Severe_
+4. * Assign someone in the group to be a monitor to make sure that every group members are on track _(Probability mitigation)_
+   
 #### Malfunctioning or Damaged Hardware _(Tiffany)_
 2. Group members may be using older technology to complete their tasks. Older hardware is more likely to fail. _Probability: 60%_
 3. A failing hard drive could mean lost information. Failing hardware could also lead to an inability to complete tasks. _Significance: Severe_
