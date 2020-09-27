@@ -40,10 +40,19 @@ What standards and procedures should be followed
 * `development` branch will contain the next version of our application
 * `master` and `development` branches cannot be pushed directly. Any commits must first: be made to a separate branch, then pull requested. Pull requests to these protected branches must be code reviewed by at least `1` other contributor. Do not approve a pull request without a detailed code-review.
 
-#### API Endpoints
+#### HTTP Endpoint Documentation
 * All HTTP endpoints will be prefixed with `/api` to avoid confusion with the standard pages.
 * All endpoints will be documented thoroughly in a Wiki page called `API Documentation`.
 * In-code documentation should link to the proper Wiki section.
+
+#### HTTP Route Organization
+* Similar endpoints should be organized in the same file.
+* These files should be in a folder under root named `routes`.
+
+#### Back-end Development Stack
+* We will use MongoDB to manage our persistent storage.
+* NodeJS will run the back-end framework `express`, available through npm.
+* To interface with NodeJS, we will use the npm package `mongoose`.
 
 # Documentation Plan
 * **Lists all the documentation for the project<br />**
@@ -54,6 +63,7 @@ What standards and procedures should be followed
 * Software Validation Test Procedure
 * Installation and Maintenance Manual
 * Documented Source Code
+* Wiki article (on GitHub) to document the HTTP endpoints of our application
 * **Apart from this, I remember the professor mentioning we could also include which point we tailored (based on his slides).**
 * **Can link to proposed standards, procedures, techniques, and tools**
 
