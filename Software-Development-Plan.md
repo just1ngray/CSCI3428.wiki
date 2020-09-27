@@ -29,6 +29,7 @@ Nicholas | Front-end lead
 Bivash | Front-end Developer OR (Open to any position that suits our project)
 Jay | Developer / QA
 Nikhil | ...
+
 Developer/Quality Assurance positions open :)
 
 # Proposed Standards, Procedures, Techniques, and Tools
@@ -38,6 +39,11 @@ What standards and procedures should be followed
 * `master` branch will contain the most up-to-date and **working** version of the code
 * `development` branch will contain the next version of our application
 * `master` and `development` branches cannot be pushed directly. Any commits must first: be made to a separate branch, then pull requested. Pull requests to these protected branches must be code reviewed by at least `1` other contributor. Do not approve a pull request without a detailed code-review.
+
+#### API Endpoints
+* All HTTP endpoints will be prefixed with `/api` to avoid confusion with the standard pages.
+* All endpoints will be documented thoroughly in a Wiki page called `API Documentation`.
+* In-code documentation should link to the proper Wiki section.
 
 # Documentation Plan
 * **Lists all the documentation for the project<br />**
