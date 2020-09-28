@@ -35,6 +35,10 @@ Developer/Quality Assurance positions open :)
 # Proposed Standards, Procedures, Techniques, and Tools
 What standards and procedures should be followed
 
+
+* mention Waterfall and prototyping development cycle
+
+
 #### Code Branching
 * `master` branch will contain the most up-to-date and **working** version of the code
 * `development` branch will contain the next version of our application
