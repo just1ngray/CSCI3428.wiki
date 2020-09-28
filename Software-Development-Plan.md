@@ -153,6 +153,7 @@ The severity of each risk is measured using these keywords: _Catastrophic_, _Sev
 
 #### Unclear Requirements (Justin)
 > This is very similar to Bivash's "Communication problems with client", are they identical?
+> Bivash: Yes, seems identical to me as well. Didn't realize while adding.
 2. Since the requirements of this project are not posted ahead of time, they must be communicated verbally during our meetings with Autism NS. Sometimes clients don't know what they want, or have difficulties describing the system programmatically. _(Probability 50%)_
 3. Autism NS representatives may become frustrated that their requirements are not being implemented properly. _Significance: Catastrophic_. And we may have to re-do pieces of the application. _Significance: Moderate_.
 4. * Schedule frequent meetings so there is enough time to convey all the software requirements. _(Probability mitigation)_
