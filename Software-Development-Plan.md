@@ -37,6 +37,7 @@ What standards and procedures should be followed
 
 
 * mention Waterfall and prototyping development cycle
+* i guess we are using python for testing
 
 
 #### Code Branching
