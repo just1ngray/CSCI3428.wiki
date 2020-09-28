@@ -68,6 +68,7 @@ What standards and procedures should be followed
 * Software Validation Test Procedure
 * Installation and Maintenance Manual
 * Documented Source Code
+* Automated tests using Python
 * Wiki article (on GitHub) to document the HTTP endpoints of our application
 * **Apart from this, I remember the professor mentioning we could also include which point we tailored (based on his slides).**
 * **Can link to proposed standards, procedures, techniques, and tools**
