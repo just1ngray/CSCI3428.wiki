@@ -146,13 +146,14 @@ The severity of each risk is measured using these keywords: _Catastrophic_, _Sev
    * Ensure the monitor understands each part of the project thoroughly so if an issue occurs, they can provide adequate explanations for struggling group members _(Impact mitigation)_
 
 #### Inadequate Risk Management _(Jay)_
-> What does everyone else think of this one?
+> What does everyone else think of this one? <br />
+> Bivash: I like the idea of this Risk. I guess we could merge Unforeseen Risk with it and modify some points slightly? (Opinion only)
 2. As we have a limited number of risks in our RMP, there may be risks that are not thought of. _(Probability: 50%)_
 3. Will have to invest time to think about impact mitigations on the spot. _(Significance: Minor-Catastrophic)_
 4. * Be ahead in time so that we do not have to hesitate to give it the time it needs when something like this comes up. _(Impact mitigation)_
 
 #### Unclear Requirements (Justin)
-> This is very similar to Bivash's "Communication problems with client", are they identical?
+> This is very similar to Bivash's "Communication problems with client", are they identical? <br />
 > Bivash: Yes, seems identical to me as well. Didn't realize while adding.
 2. Since the requirements of this project are not posted ahead of time, they must be communicated verbally during our meetings with Autism NS. Sometimes clients don't know what they want, or have difficulties describing the system programmatically. _(Probability 50%)_
 3. Autism NS representatives may become frustrated that their requirements are not being implemented properly. _Significance: Catastrophic_. And we may have to re-do pieces of the application. _Significance: Moderate_.
