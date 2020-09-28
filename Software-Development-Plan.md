@@ -134,6 +134,12 @@ The severity of each risk is measured using these keywords: _Catastrophic_, _Sev
 2. Some members might have difficulty while working entirely online. time_Probability: 70%_
 3. Missed deadline for the documentation and code as well as the confusion over the responsibility. _Significance: Severe_
 4. * Assign someone in the group to be a monitor to make sure that every group members are on track _(Probability mitigation)_
+
+#### Communication problems with client _(Bivash)_
+2. Sometimes it is hard to reach out to the client or clients might unable to explain what they want exactly. time_Probability: 20 %_
+3. Project might delay or go in off direction _Significance: Severe_
+4. * Schedule meeting in advance with clients _(Probability mitigation)_
+   * Keep in touch with the clients about the progress of the project. _(Impact mitigation)_
    
 #### Malfunctioning or Damaged Hardware _(Tiffany)_
 2. Group members may be using older technology to complete their tasks. Older hardware is more likely to fail. _Probability: 60%_
