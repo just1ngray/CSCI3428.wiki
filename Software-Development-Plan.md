@@ -183,3 +183,10 @@ The severity of each risk is measured using these keywords: _Catastrophic_, _Sev
 3. Reduce the functionality of the software to compensate for the business budget. (Significance: Minor)
 4. * **Task Managing** that group member have significant time to deliver the expectation of the client on actual time. (Impact Moderate)
    *  Issues that are not identified earlier can create a last-minute hurdle to meeting deadlines. (Probability mitigation)
+
+#### Unclear Requirements (Justin)
+2. Since the requirements of this project are not posted ahead of time, they must be communicated verbally during our meetings with Autism NS. Sometimes clients don't know what they want, or have difficulties describing the system programmatically. _(Probability 50%)_
+3. Autism NS representatives may become frustrated that their requirements are not being implemented properly. _Significance: Catastrophic_. And we may have to re-do pieces of the application. _Significance: Moderate_.
+4. * Schedule frequent meetings so there is enough time to convey all the software requirements. _(Probability mitigation)_
+   * During meetings, ask enough relevant questions to fully describe a requirement in detail. _(Probability mitigation)_
+   * At the end of each meeting, summarize the requirements so it's clear what will be done. _(Impact mitigation)_
