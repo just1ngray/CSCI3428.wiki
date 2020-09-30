@@ -117,7 +117,7 @@ The severity of each risk is measured using these keywords: _Catastrophic_, _Sev
 4. * Assign someone in the group to be a monitor to make sure that every group members are on track _(Probability mitigation)_
 
 #### Over-distribution of Code Base _(Nicholas)_
-> If this is focused on conflicts with our GitHub merges, then should we be more specific? We could call it “Overlapping Development” or something?
+> If this is focused on conflicts with our GitHub merges, then should we be more specific? We could call it “Overlapping Development” or something? <br />
 > Or as some of the group members might not have experience with GitHub/live codeshare, so it's likely. 
 
 2. The combination of multiple users code/components can cause issues and delays in development due to program related errors that arise. _Probability: 95%_
@@ -133,7 +133,7 @@ The severity of each risk is measured using these keywords: _Catastrophic_, _Sev
    * Keep in touch with the clients about the progress of the project. _(Impact mitigation)_
    
 #### Malfunctioning or Damaged Hardware
-> Do you think the probability is really 60%? I suppose I am not familiar with everyone’s setups, but I hope it’s much lower than that!
+> Do you think the probability is really 60%? I suppose I am not familiar with everyone’s setups, but I hope it’s much lower than that!<br />
 > Maybe 20-30% probability?
 2. Group members may be using older technology to complete their tasks. Older hardware is more likely to fail. _(Probability: 60%)_
 3. A failing hard drive could mean lost information. Failing hardware could also lead to an inability to complete tasks. _(Significance: Severe)_
