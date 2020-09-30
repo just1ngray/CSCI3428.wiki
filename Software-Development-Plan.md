@@ -118,13 +118,15 @@ The severity of each risk is measured using these keywords: _Catastrophic_, _Sev
 
 #### Over-distribution of Code Base _(Nicholas)_
 > If this is focused on conflicts with our GitHub merges, then should we be more specific? We could call it “Overlapping Development” or something?
+> Or as some of the group members might not have experience with GitHub/live codeshare, so it's likely. 
+
 2. The combination of multiple users code/components can cause issues and delays in development due to program related errors that arise. _Probability: 95%_
 3. Time delays caused by fixing the issues and testing the fix that was applied. _Significance: Moderate_
 4. * Components of project should be split so that there are not too many group members working on one thing. _(Probability mitigation)_
    * Good communication between group members can greatly reduce issues like this from occurring. _(Probability mitigation)_
    * Using platforms like (GitHub) and (VS Code Live Share) makes changes easier to track and allows for smoother identification of issues. _(Impact mitigation)_
 
-#### Communication problems with client _(Bivash)_
+(DELETE) #### Communication problems with client _(Bivash)_
 2. Sometimes it is hard to reach out to the client or clients might unable to explain what they want exactly. time_Probability: 20 %_
 3. Project might delay or go in off direction _Significance: Severe_
 4. * Schedule meeting in advance with clients _(Probability mitigation)_
@@ -132,6 +134,7 @@ The severity of each risk is measured using these keywords: _Catastrophic_, _Sev
    
 #### Malfunctioning or Damaged Hardware
 > Do you think the probability is really 60%? I suppose I am not familiar with everyone’s setups, but I hope it’s much lower than that!
+> Maybe 20-30% probability?
 2. Group members may be using older technology to complete their tasks. Older hardware is more likely to fail. _(Probability: 60%)_
 3. A failing hard drive could mean lost information. Failing hardware could also lead to an inability to complete tasks. _(Significance: Severe)_
 4. * Ensure all code is backed up at all times on GitHub _(Impact mitigation)_
@@ -147,14 +150,13 @@ The severity of each risk is measured using these keywords: _Catastrophic_, _Sev
 
 #### Inadequate Risk Management _(Jay)_
 > What does everyone else think of this one? <br />
-> Bivash: I like the idea of this Risk. I guess we could merge Unforeseen Risk with it and modify some points slightly? (Opinion only)
+> It’s a good idea. Just have to clarify point 3 or we could make up some points based on this. Like, there can be another hurricane in Halifax or some unpredictable risks to the project. It seems there could be no probability mitigation, we will have to focus on impact mitigation. Probability can be < 20%
+
 2. As we have a limited number of risks in our RMP, there may be risks that are not thought of. _(Probability: 50%)_
-3. Will have to invest time to think about impact mitigations on the spot. _(Significance: Minor-Catastrophic)_
+3. Will have to invest time to think about impact mitigations and plans to cope up with the situation on the spot. _(Significance: Minor-Catastrophic)_
 4. * Be ahead in time so that we do not have to hesitate to give it the time it needs when something like this comes up. _(Impact mitigation)_
 
 #### Unclear Requirements (Justin)
-> This is very similar to Bivash's "Communication problems with client", are they identical? <br />
-> Bivash: Yes, seems identical to me as well. Didn't realize while adding.
 2. Since the requirements of this project are not posted ahead of time, they must be communicated verbally during our meetings with Autism NS. Sometimes clients don't know what they want, or have difficulties describing the system programmatically. _(Probability 50%)_
 3. Autism NS representatives may become frustrated that their requirements are not being implemented properly. _Significance: Catastrophic_. And we may have to re-do pieces of the application. _Significance: Moderate_.
 4. * Schedule frequent meetings so there is enough time to convey all the software requirements. _(Probability mitigation)_
