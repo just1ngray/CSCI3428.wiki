@@ -126,7 +126,7 @@ The severity of each risk is measured using these keywords: _Catastrophic_, _Sev
    * Good communication between group members can greatly reduce issues like this from occurring. _(Probability mitigation)_
    * Using platforms like (GitHub) and (VS Code Live Share) makes changes easier to track and allows for smoother identification of issues. _(Impact mitigation)_
 
-(DELETE) #### Communication problems with client _(Bivash)_
+#### (DELETE) >>> Communication problems with client _(Bivash)_  
 2. Sometimes it is hard to reach out to the client or clients might unable to explain what they want exactly. time_Probability: 20 %_
 3. Project might delay or go in off direction _Significance: Severe_
 4. * Schedule meeting in advance with clients _(Probability mitigation)_
