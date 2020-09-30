@@ -19,7 +19,7 @@ Tasks, resources, time it should take (todo: Gantt Chart)
 * The new features not yet implemented with very brief descriptions
 
 # Team Organization
-todo: convert to graph 
+todo: convert to graph (tiffany)
 
 Name | Role
 ---|---
@@ -37,6 +37,10 @@ What standards and procedures should be followed
 * mention Waterfall and prototyping development cycle
 * i guess we are using python for testing
 
+#### Naming
+* Branches should be named _todo..._
+* Final constant variables should be declared as `const` and UPPER_CASE
+* etc.
 
 #### Code Branching
 * `master` branch will contain the most up-to-date and **working** version of the code
