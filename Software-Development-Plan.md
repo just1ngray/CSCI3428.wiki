@@ -21,14 +21,7 @@ Tasks, resources, time it should take (todo: Gantt Chart)
 # Team Organization
 todo: convert to graph (tiffany)
 
-Name | Role
----|---
-Justin | Leader
-Tiffany | Monitor
-Nicholas | Front-end lead
-Bivash | Developer
-Jay | Developer
-Nikhil | Developer
+
 
 # Proposed Standards, Procedures, Techniques, and Tools
 What standards and procedures should be followed
