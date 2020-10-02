@@ -19,8 +19,7 @@ Tasks, resources, time it should take (todo: Gantt Chart)
 * The new features not yet implemented with very brief descriptions
 
 # Team Organization
-todo: convert to graph (tiffany)
-
+![Team Organization Diagram](https://user-images.githubusercontent.com/71397219/94944365-8ad5fe00-04af-11eb-9b01-0d8d9395d99e.png)
 
 
 # Proposed Standards, Procedures, Techniques, and Tools
