@@ -137,9 +137,7 @@ The severity of each risk is measured using these keywords: _Catastrophic_, _Sev
    * Keep in touch with the clients about the progress of the project. _(Impact mitigation)_
    
 #### Malfunctioning or Damaged Hardware
-> Do you think the probability is really 60%? I suppose I am not familiar with everyone’s setups, but I hope it’s much lower than that!<br />
-> Maybe 20-30% probability?
-2. Group members may be using older technology to complete their tasks. Older hardware is more likely to fail. _(Probability: 60%)_
+2. Group members may be using older technology to complete their tasks. Older hardware is more likely to fail. _(Probability: 20%)_
 3. A failing hard drive could mean lost information. Failing hardware could also lead to an inability to complete tasks. _(Significance: Severe)_
 4. * Ensure all code is backed up at all times on GitHub _(Impact mitigation)_
    * Ensure each group member has backup technology _(Probability mitigation)_
