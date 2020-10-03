@@ -7,7 +7,7 @@ This document is intended to provide a specific and actionable plan to develop a
 1. [Scope](#scope)
 2. [Project Schedule](#project-schedule)
 3. [Team Organization](#team-organization)
-4. [Proposed Standards, Procedures, Techniques, and Tools](#proposed-standards,-procedures,-techniques,-and-tools)
+4. [Proposed Standards, Procedures, Techniques, and Tools](#proposed-standards-procedures-techniques-and-tools)
 5. [Documentation Plan](#documentation-plan)
 6. [Risk Management Plan](#risk-management-plan)
 
