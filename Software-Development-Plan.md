@@ -1,7 +1,17 @@
 # Scope
-What is in this document
+This document is intended to provide a specific and actionable plan to develop a simplified and simulated email system for Autism NS. This application is developed in association with CSCI3428 (Software Engineering) at Saint Mary's University.  
+<br />
+**By:** Bivash Pandey, Jay Patel, Justin Gray, Nicholas Morash, Nikhil Bhardwaj, and Tiffany Conrad.
 
-# Schedule
+#### In this Document:
+1. [Scope](#scope)
+2. [Project Schedule](#project-schedule)
+3. [Team Organization](#team-organization)
+4. [Proposed Standards, Procedures, Techniques, and Tools](#proposed-standards,-procedures,-techniques,-and-tools)
+5. [Documentation Plan](#documentation-plan)
+6. [Risk Management Plan](#risk-management-plan)
+
+# Project Schedule
 Tasks, resources, time it should take (todo: Gantt Chart)  
 1. Sept 30: Group leader to submit project status report (Brightspace)
 2. Oct 5: Software Development Plan
