@@ -69,11 +69,11 @@ What standards and procedures should be followed
 * Wiki article (on GitHub) to document the HTTP endpoints of our application
 
 # Risk Management Plan
-The top 10 risks by probability. Each risk should have:<br />
-1. Name of the risk<br />
-2. Estimated probability (+ rationale)<br />
-3. Impact on the project if the risk occurs, plus a scale of significance (i.e. catastrophic)<br />
-4. Mitigation strategies. Each strategy should describe if it helps decrease probability or impact<br />
+The top 10 risks by probability. Each risk has:
+1. Name of the risk
+2. Estimated probability (and rationale)
+3. Impact on the project if the risk occurs, plus a scale of significance (i.e. catastrophic)
+4. Mitigation strategies: each strategy should describe if it helps decrease probability or impact
 
 The severity of each risk is measured using these keywords: _Catastrophic_, _Severe_, _Substantial_, _Moderate_, _Minor_
 
@@ -88,17 +88,15 @@ The severity of each risk is measured using these keywords: _Catastrophic_, _Sev
 2. Meeting deadlines can be difficult. Especially when they're artificially created by yourself or other group-members. Sometimes, one piece of the application will need to be finished before another can get started; causing a group-member to wait for another. _(Probability: 95%)_
 3. Group-members may become frustrated at each other, and contributors closer to the deadline will have less time to complete their tasks. _(Significance: Severe)_
 4. * Group-members working on a linear task can coordinate their development using the same mock-data such that each contributor will either use or generate this data given a specific input. _(Probability and Impact mitigation)_
-   * Early deadlines should be set starting for linear tasks. _(Probability mitigation)_
+   * Early deadlines (slack time) should be set starting for linear tasks. _(Probability mitigation)_
    * Contributors will ask for help and/or notify others when they're running behind schedule. The designated monitor may also check-in on their development progress. _(Impact mitigation)_
 
-#### Poor Management of Tasks
+#### Poor Management of Human Resources
 2. Group members may have completed their tasks and be idle. At the same time others have not completed their tasks or are falling behind. _(Probability: 90%)_
 3. Wasted time waiting for other members to catch up. Lost development time from idle group members. _(Significance: Minor)_
 4. * Components of code should be weighed in cost (time), as well as difficulty to ensure tasks are fairly distributed. _(Probability mitigation)_
    * Tasks should be distributed while keeping the strengths of each group member in mind. _(Probability mitigation)_
    * Idle group members should take it upon themselves to reach out to help mitigate time loss. _(Impact mitigation)_
-
-
 
 #### Loss of Group Members
 2. A member of the group may become ill, or unable to work on the project due to external factors for an indeterminate amount of time. _(Probability: 30%)_
@@ -109,50 +107,37 @@ The severity of each risk is measured using these keywords: _Catastrophic_, _Sev
 
 #### Inefficiencies related to Online Collaboration
 2. Some members might have difficulty while working entirely online. _(Probability: 70%)_
-3. Missed deadline for the documentation and code as well as the confusion over the responsibility. _(Significance: Severe)_
+3. Missed deadlines and confusion over the responsibility of tasks. _(Significance: Severe)_
 4. * Assign someone in the group to be a monitor to make sure that every group members are on track _(Probability mitigation)_
 
-#### Over-distribution of Code Base _(Nicholas)_
-> If this is focused on conflicts with our GitHub merges, then should we be more specific? We could call it “Overlapping Development” or something? <br />
-> Or as some of the group members might not have experience with GitHub/live codeshare, so it's likely. 
-
-2. The combination of multiple users code/components can cause issues and delays in development due to program related errors that arise. _Probability: 95%_
-3. Time delays caused by fixing the issues and testing the fix that was applied. _Significance: Moderate_
-4. * Components of project should be split so that there are not too many group members working on one thing. _(Probability mitigation)_
+#### Over-distribution of Code Base
+2. Merging code from different branches may cause obvious conflicts as well as introducing serious bugs. Some developers are new to GitHub, and therefore may mistakingly modify irrelevant files in a merge. _(Probablity: 70%)_
+3. Time delays caused by fixing the conflicts and testing for additional bugs. _(Significance: Moderate)_
+4. * Components of project should be split so that each group member can work on their own issue/task. _(Probability mitigation)_
    * Good communication between group members can greatly reduce issues like this from occurring. _(Probability mitigation)_
-   * Using platforms like (GitHub) and (VS Code Live Share) makes changes easier to track and allows for smoother identification of issues. _(Impact mitigation)_
-
-#### (DELETE) >>> Communication problems with client _(Bivash)_  
-2. Sometimes it is hard to reach out to the client or clients might unable to explain what they want exactly. time_Probability: 20 %_
-3. Project might delay or go in off direction _Significance: Severe_
-4. * Schedule meeting in advance with clients _(Probability mitigation)_
-   * Keep in touch with the clients about the progress of the project. _(Impact mitigation)_
+   * Code reviews will be required by any contributor before the merge can be approved. This helps prevent introducing conflicts and unchecked bugs. _(Impact mitigation)_
    
 #### Malfunctioning or Damaged Hardware
 2. Group members may be using older technology to complete their tasks. Older hardware is more likely to fail. _(Probability: 20%)_
 3. A failing hard drive could mean lost information. Failing hardware could also lead to an inability to complete tasks. _(Significance: Severe)_
-4. * Ensure all code is backed up at all times on GitHub _(Impact mitigation)_
-   * Ensure each group member has backup technology _(Probability mitigation)_
+4. * Ensure all code is backed up at all times on GitHub. _(Impact mitigation)_
+   * Ensure each group member has backup technology. _(Probability mitigation)_
 
 #### Unknown Objectives
-> Looks great - but we might need to flesh out point #3 a bit more. Suggestion: “Due to breakdowns in communication, group members may lose sight of their tasks. This could cause a loss in morale, development time, and less effort for the tasks“?
-2. Group members may not understand certain parts of the software, or may not be sure of what is expected of them _(Probability: 75%)_
-3. Loss of development due to uncertainty. Members may lose morale. _(Significance: Minor)_
-4. * Encourage members to ask as many questions as needed _(Probability mitigation)_
-   * Produce adequate explanations during the entirety of the project _(Probability mitigation)_
-   * Ensure the monitor understands each part of the project thoroughly so if an issue occurs, they can provide adequate explanations for struggling group members _(Impact mitigation)_
+2. Group members may not understand certain parts of the software, or may not be sure of what is expected of them _(Probability: 50%)_
+3. Due to breakdowns in communication, group members may lose sight of their tasks. This could cause a loss in morale, development time, and less effort for the tasks. _(Significance: Minor)_
+4. * Encourage members to ask as many questions as needed. _(Probability mitigation)_
+   * Produce adequate explanations during the entirety of the project. _(Probability mitigation)_
+   * Ensure the monitor understands each part of the project thoroughly so if an issue occurs, they can provide adequate explanations for struggling group members. _(Impact mitigation)_
 
-#### Inadequate Risk Management _(Jay)_
-> What does everyone else think of this one? <br />
-> It’s a good idea. Just have to clarify point 3 or we could make up some points based on this. Like, there can be another hurricane in Halifax or some unpredictable risks to the project. It seems there could be no probability mitigation, we will have to focus on impact mitigation. Probability can be < 20%
+#### Inadequate Risk Management
+2. As we have a limited number of risks in our Risk Management Plan, there will always be risks that are not clearly explored. _(Probability: 20%)_
+3. Depending on the exact risk, the impact can vary substantially. A bad weather system could knock-out power for a week and prevent any development _(Significance: Significant)_, or Autism NS may temporarily close for indeterminate reasons _(Significance: Moderate)_. We must invest time to think about impact mitigations and plans to solve the situation on the spot. _(Significance: Minor-Catastrophic)_
+4. * Be ahead in development time so that we can focus on unplanned risks. _(Impact mitigation)_
 
-2. As we have a limited number of risks in our RMP, there may be risks that are not thought of. _(Probability: 50%)_
-3. Will have to invest time to think about impact mitigations and plans to cope up with the situation on the spot. _(Significance: Minor-Catastrophic)_
-4. * Be ahead in time so that we do not have to hesitate to give it the time it needs when something like this comes up. _(Impact mitigation)_
-
-#### Unclear Requirements (Justin)
+#### Unclear Requirements
 2. Since the requirements of this project are not posted ahead of time, they must be communicated verbally during our meetings with Autism NS. Sometimes clients don't know what they want, or have difficulties describing the system programmatically. _(Probability 50%)_
-3. Autism NS representatives may become frustrated that their requirements are not being implemented properly. _Significance: Catastrophic_. And we may have to re-do pieces of the application. _Significance: Moderate_.
+3. Autism NS representatives may become frustrated that their requirements are not being implemented properly. _(Significance: Catastrophic)_. And we may have to re-do pieces of the application. _(Significance: Moderate)_.
 4. * Schedule frequent meetings so there is enough time to convey all the software requirements. _(Probability mitigation)_
    * During meetings, ask enough relevant questions to fully describe a requirement in detail. _(Probability mitigation)_
    * At the end of each meeting, summarize the requirements so it's clear what will be done. _(Impact mitigation)_
