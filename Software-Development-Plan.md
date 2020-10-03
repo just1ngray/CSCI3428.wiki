@@ -23,24 +23,24 @@ Tasks, resources, time it should take (todo: Gantt Chart)
 
 
 # Proposed Standards, Procedures, Techniques, and Tools
-What standards and procedures should be followed
+#### Waterfall/Prototyping Development Cycle
+* Development of the application will be planned ahead of time.
+* The development plan should include specific and actionable steps.
+* All of the following processes should be followed: requirements analysis, system design, software design, software implementation, unit testing, integration testing, system testing, acceptance testing, and finally operation and maintenance.
+* Periodically meet with Autism NS to show a partially developed prototype of the application.
 
-
-* mention Waterfall and prototyping development cycle
-* i guess we are using python for testing
-
-#### Naming
-* Branches should be named _todo..._
-* Final constant variables should be declared as `const` and UPPER_CASE
-* etc.
+#### Testing
+* Automated testing will be written and performed in Python.
+* Manual testing should be used before every pull request.
 
 #### Code Branching
-* `master` branch will contain the most up-to-date and **working** version of the code
+* `master` branch will contain the most up-to-date and _working_ version of the application
 * `development` branch will contain the next version of our application
 * `master` and `development` branches cannot be pushed directly. Any commits must first: be made to a separate branch, then pull requested. Pull requests to these protected branches must be code reviewed by at least `1` other contributor. Do not approve a pull request without a detailed code-review.
+* Branches shouldn't be multi-purpose. A branch dedicated to fixing issues should not implement a new feature. A branch dedicated to a new feature shouldn't change the behaviour of other features. Instead, create multiple branches and pull-request them individually.
 
 #### HTTP Endpoint Documentation
-* All HTTP endpoints will be prefixed with `/api` to avoid confusion with the standard pages.
+* All HTTP endpoints will be prefixed with `/api` to avoid confusion with serving standard pages.
 * All endpoints will be documented thoroughly in a Wiki page called `API Documentation`.
 * In-code documentation should link to the proper Wiki section.
 
@@ -49,16 +49,20 @@ What standards and procedures should be followed
 * These files should be in a folder under root named `routes`.
 
 #### Back-end Development Stack
-* We will use MongoDB to manage our persistent storage.
-* NodeJS will run the back-end framework `express`, available through npm.
-* To interface with NodeJS, we will use the npm package `mongoose`.
+Entirely lowercased names are available as npm packages ([npmjs.com](https://npmjs.com)).
+* `NodeJS` will manage all server operations.
+* `MongoDB` will be our database management system.
+* `express` will help `NodeJS` serve HTTP requests.
+* `mongoose` will be used to interface NodeJS with `MongoDB`.
+* `bcrypt` will be used to securely hash passwords before they're stored in `MongoDB`.
+* `jsonwebtoken` will be used for authorizing clients who have already logged in, without requiring a password each time.
+
+#### Front-end Development Stack
+* `ReactJS` will be our JavaScript framework to develop a dynamic application.
+* `Redux` will help `ReactJS` manage application-wide session-level.
+* `React-Router-Dom` will allow our single page application to route over multiple URL paths.
 
 # Documentation Plan
-* _Lists all the documentation for the project_
-* _Can link to proposed standards, procedures, techniques, and tools_
-
-<br />
-
 * Software Development Plan
 * Software Requirements Specification
 * Top Level Design Document
@@ -66,7 +70,7 @@ What standards and procedures should be followed
 * Installation and Maintenance Manual
 * Documented Source Code
 * Automated tests using Python
-* Wiki article (on GitHub) to document the HTTP endpoints of our application
+* Wiki article on GitHub to document the HTTP endpoints of our application
 
 # Risk Management Plan
 The top 10 risks by probability. Each risk has:
