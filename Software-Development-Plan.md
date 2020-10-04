@@ -22,7 +22,9 @@ Tasks, resources, the time it should take (todo: Gantt Chart)
 6. Dec 9: Automated Test Software and Results (10%) & Finished Project (40%) & Installation and Maintenance Manual (10%) & Reflective Summary (10%)
 
 #### Gantt Chart
-![Gantt Chart](https://user-images.githubusercontent.com/61528769/95014205-c55ca980-061b-11eb-9d03-f4a224f2c6cf.PNG)
+
+![Gantt Chart](https://user-images.githubusercontent.com/61528769/95014313-6481a100-061c-11eb-92f8-c3669cec380a.PNG)
+
 
 1. Status reports
 * On the deadlines mentioned in the chart, the group leader will be submitting a status report of the project.
