@@ -21,7 +21,7 @@ Tasks, resources, the time it should take (todo: Gantt Chart)
 5. Nov 16: Software Requirements Specification (10%) & Software Validation Test Procedure (5%)
 6. Dec 9: Automated Test Software and Results (10%) & Finished Project (40%) & Installation and Maintenance Manual (10%) & Reflective Summary (10%)
 
-####Gantt Chart
+#### Gantt Chart
 1. Status reports
 * On the deadlines mentioned in the chart, group leader will be submitting a status report of project.
 2. Software Development Plan
