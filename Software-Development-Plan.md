@@ -12,52 +12,67 @@ This document is intended to provide a specific and actionable plan to develop a
 6. [Risk Management Plan](#risk-management-plan)
 
 # Project Schedule
-Tasks, resources, the time it should take (todo: Gantt Chart)  
-1. Sept 30: Group leader to submit project status report (Brightspace)
-2. Oct 5: Software Development Plan
-2. Oct 7: Group leader to submit project status report (Brightspace) & Next prototype ready to present
-3. Oct 21: Group leader to submit project status report (Brightspace) & Next prototype ready to present
-4. Oct 28: Group leader to submit project status report (Brightspace) & Next prototype ready to present & Top Level Design Document
-5. Nov 16: Software Requirements Specification (10%) & Software Validation Test Procedure (5%)
-6. Dec 9: Automated Test Software and Results (10%) & Finished Project (40%) & Installation and Maintenance Manual (10%) & Reflective Summary (10%)
-
-#### Gantt Chart
-
 ![Gantt Chart](https://user-images.githubusercontent.com/61528769/95014313-6481a100-061c-11eb-92f8-c3669cec380a.PNG)
 
+All group members will collaborate in creating each of these tasks unless otherwise specified.
 
-1. Status reports
-* On the deadlines mentioned in the chart, the group leader will be submitting a status report of the project.
-2. Software Development Plan
-* The team will have the Software Development Plan ready by 3rd Oct with 2 days of slack time.
-3. Top-Level Design Document  
-* Group to get a Top-Level Design Document, ready on 26th Oct with 2 days of slack time.  
-4. Prototype 1, Prototype 2, and Prototype 3
-* All the front-end and back-end work should be till our soft deadline.
-* Prototype 1 of the project will be ready to present on 30th Sep.
-* Prototype 2 of the project to be submitted on 5th Oct with 2 days of slack time.
-* Prototype 3 to be completed on 18th Oct with 2 days of slack time.
-
-5. Software Requirements Specifications
-* Software Requirements Specifications should be ready on 14th Nov with 2 days of slack time.
-6. Software Validation Test Procedure 
-* Software Validation Test Procedure to be done on 14th Nov with 2 days of slack time.
-7. Software test results 
-* Software test results on 6th Dec with 3 days of slack time.
-8. Installation and Maintenance Manual  
-* Installation and Maintenance Manual 5th Dec with 3 days of slack time.
-9. Documented, tested, and installed software 
-* Documented, tested, and installed software to be completed by the 6th of Dec with 3 days of slack time.
-10. Public and private reflective summary 
-* Due on 9th Dec.
-
-
-#### Project Status Report (Justin & Tiffany)
+#### 1. Status reports (Justin & Tiffany only)
 * The operational state of the software
 * The URL of the software
 * The software username and password
 * The new features implemented with very brief descriptions
 * The new features not yet implemented with very brief descriptions
+* On the deadlines mentioned in the chart, the group leader will be submitting a status report of the project.
+
+#### 2. Software Development Plan
+* The team will have the Software Development Plan ready by 3rd Oct with 2 days of slack time.
+* Nicholas to convert SDP Wiki Article to LaTeX format.
+* Tiffany to create Team Organization Diagram.
+* Jay, Bivash, Nikhil to create Gantt Chart.
+* Justin to delegate tasks, clean-up the file, and proof-reading.
+* All group members will collaborate on Risk Management Plan.
+
+#### 3. Top-Level Design Document  
+* Group to get a Top-Level Design Document, ready on 26th Oct with 2 days of slack time.
+
+#### 4. Prototypes 1 to 4
+* Prototype 1 of the project will be ready to present on 30th Sep. Exactly the same code from Mobile App Development.
+* Prototype 2 of the project to be submitted on 5th Oct with 2 days of slack time. Add a checklist (to Mobile App Development System) before sending an email instead of a single clickable message.
+* Prototype 3 to be completed on 18th Oct with 2 days of slack time.
+* Prototype 4 to be completed on 28th Oct with 2 days of slack time.
+* Nicholas will lead front-end development.
+* Justin will lead back-end development.
+* Tiffany to monitor group members and ensure everyone is on-time and understanding the code.
+* Bivash, Jay, and Nikhil to assist in general development tasks, quality assurance, and periodic testing.
+
+#### 5. Software Requirements Specifications
+* Software Requirements Specifications should be ready on 14th Nov with 2 days of slack time.
+* Requirements should be uniquely identifiable as a three-digit number. Once the unique ID is set, this will not be changed.
+* Similar requirements should be grouped together (but not necessarily having neighbouring IDS).
+* Requirements should be unambiguous. Convert pronouns to names, and adverbs into quantifiers.
+* Requirements should be referred to by ID, not by name.
+* Technical implementation shouldn't be a part of a requirement.
+
+#### 6. Software Validation Test Procedure 
+* Software Validation Test Procedure to be done on 14th Nov with 2 days of slack time.
+
+#### 7. Software test results 
+* Software test results on 6th Dec with 3 days of slack time.
+
+#### 8. Installation and Maintenance Manual  
+* Installation and Maintenance Manual 5th Dec with 3 days of slack time.
+* Written as Wiki Article on GitHub repo.
+* Convert to LaTeX.
+
+#### 9. Documented, tested, and installed software 
+* Documented, tested, and installed software to be completed by the 6th of Dec with 3 days of slack time.
+
+#### 10. Public and private reflective summary 
+* Due on 9th Dec.
+* All group members to keep a private journal of non-technical progress. (Not submitted)
+* All group members to individually submit a public reflective summary by 9th Dec.
+
+
 
 # Team Organization
 ![Team Organization Diagram](https://user-images.githubusercontent.com/71397219/94944365-8ad5fe00-04af-11eb-9b01-0d8d9395d99e.png)
