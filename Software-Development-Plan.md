@@ -93,7 +93,7 @@ All group members will collaborate in creating each of these tasks unless otherw
 * `master` branch will contain the most up-to-date and _working_ version of the application
 * `development` branch will contain the next version of our application
 * `master` and `development` branches cannot be pushed directly. Any commits must first: be made to a separate branch, then pull requested. Pull requests to these protected branches must be code reviewed by at least `1` other contributor. Do not approve a pull request without a detailed code-review.
-* Branches shouldn't be multi-purpose. A branch dedicated to fixing issues should not implement a new feature. A branch dedicated to a new feature shouldn't change the behaviour of other features. Instead, create multiple branches and pull-request them individually.
+* Branches shouldn't be multi-purpose. Branches should have a specific name depending on their purpose. `Reason-ID-Extra`: for example `fix-issue4`, `fix-issue4-a`, `req-issue1` if the requirement is an issue, or `req-srs23`.
 
 #### HTTP Endpoint Documentation
 * All HTTP endpoints will be prefixed with `/api` to avoid confusion with serving standard pages.
