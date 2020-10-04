@@ -22,14 +22,16 @@ Tasks, resources, the time it should take (todo: Gantt Chart)
 6. Dec 9: Automated Test Software and Results (10%) & Finished Project (40%) & Installation and Maintenance Manual (10%) & Reflective Summary (10%)
 
 #### Gantt Chart
+![](![Gantt Chart](https://user-images.githubusercontent.com/61528769/95014205-c55ca980-061b-11eb-9d03-f4a224f2c6cf.PNG))
+
 1. Status reports
-* On the deadlines mentioned in the chart, group leader will be submitting a status report of project.
+* On the deadlines mentioned in the chart, the group leader will be submitting a status report of the project.
 2. Software Development Plan
-* The team will have Software Development Plan ready by 3rd Oct with 2 days of slack time.
+* The team will have the Software Development Plan ready by 3rd Oct with 2 days of slack time.
 3. Top-Level Design Document  
 * Group to get a Top-Level Design Document, ready on 26th Oct with 2 days of slack time.  
 4. Prototype 1, Prototype 2, and Prototype 3
-* All the fron-end and back-end work should be till our soft deadline.
+* All the front-end and back-end work should be till our soft deadline.
 * Prototype 1 of the project will be ready to present on 30th Sep.
 * Prototype 2 of the project to be submitted on 5th Oct with 2 days of slack time.
 * Prototype 3 to be completed on 18th Oct with 2 days of slack time.
@@ -43,7 +45,7 @@ Tasks, resources, the time it should take (todo: Gantt Chart)
 8. Installation and Maintenance Manual  
 * Installation and Maintenance Manual 5th Dec with 3 days of slack time.
 9. Documented, tested, and installed software 
-* Documented, tested, and installed software to be completed by 6th of Dec with 3 days of slack time.
+* Documented, tested, and installed software to be completed by the 6th of Dec with 3 days of slack time.
 10. Public and private reflective summary 
 * Due on 9th Dec.
 
