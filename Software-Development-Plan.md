@@ -12,7 +12,7 @@ This document is intended to provide a specific and actionable plan to develop a
 6. [Risk Management Plan](#risk-management-plan)
 
 # Project Schedule
-Tasks, resources, time it should take (todo: Gantt Chart)  
+Tasks, resources, the time it should take (todo: Gantt Chart)  
 1. Sept 30: Group leader to submit project status report (Brightspace)
 2. Oct 5: Software Development Plan
 2. Oct 7: Group leader to submit project status report (Brightspace) & Next prototype ready to present
@@ -20,6 +20,33 @@ Tasks, resources, time it should take (todo: Gantt Chart)
 4. Oct 28: Group leader to submit project status report (Brightspace) & Next prototype ready to present & Top Level Design Document
 5. Nov 16: Software Requirements Specification (10%) & Software Validation Test Procedure (5%)
 6. Dec 9: Automated Test Software and Results (10%) & Finished Project (40%) & Installation and Maintenance Manual (10%) & Reflective Summary (10%)
+
+#Gantt Chart
+1. Status reports
+* On the deadlines mentioned in the chart, group leader will be submitting a status report of project.
+2. Software Development Plan
+* The team will have Software Development Plan ready by 3rd Oct with 2 days of slack time.
+3. Top-Level Design Document  
+* Group to get a Top-Level Design Document, ready on 26th Oct with 2 days of slack time.  
+4. Prototype 1, Prototype 2, and Prototype 3
+* All the fron-end and back-end work should be till our soft deadline.
+* Prototype 1 of the project will be ready to present on 30th Sep.
+* Prototype 2 of the project to be submitted on 5th Oct with 2 days of slack time.
+* Prototype 3 to be completed on 18th Oct with 2 days of slack time.
+
+5. Software Requirements Specifications
+* Software Requirements Specifications should be ready on 14th Nov with 2 days of slack time.
+6. Software Validation Test Procedure 
+* Software Validation Test Procedure to be done on 14th Nov with 2 days of slack time.
+7. Software test results 
+* Software test results on 6th Dec with 3 days of slack time.
+8. Installation and Maintenance Manual  
+* Installation and Maintenance Manual 5th Dec with 3 days of slack time.
+9. Documented, tested, and installed software 
+* Documented, tested, and installed software to be completed by 6th of Dec with 3 days of slack time.
+10. Public and private reflective summary 
+* Due on 9th Dec.
+
 
 #### Project Status Report (Justin & Tiffany)
 * The operational state of the software
