@@ -23,7 +23,7 @@ POST to `/api/account/login` and send the request body:
 | 404 | Account not found. | No account is found by that email |
 
 ### /change-credentials/:account_id
-POST to `/api/change-password/:account_id` where `:account_id` is the account _id of the account to be password changed.
+POST to `/api/account/change-password/:account_id` where `:account_id` is the account _id of the account to be password changed.
 Request body:
 ```
 {
