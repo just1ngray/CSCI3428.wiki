@@ -12,11 +12,11 @@ The `request header` should contain a key-value pair: `x-auth-token: JWT` where 
 POST to `/api/account/login` and send the request body:
 ```
 { 
-  username: <U>, 
-  password: <P>
+  username: U, 
+  password: P
 }
 ```
-Where <U> is the unique email address associated with the account. And <P> is the unhashed password associated with the target account.
+Where **U** is the unique email address associated with the account. And **P** is the unhashed password associated with the target account.
 | Status | Message | Description |
 | ------ | ------- | ----------- |
 | 200 | Ok. | JSONWebToken is sent in response body |
