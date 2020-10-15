@@ -25,7 +25,7 @@ POST to `/api/account/login` and send the request body:
 
 ### /change-credentials/:account_id
 Change your account's name, email, or password.  
-POST to `/api/account/change-password/:account_id` where `:account_id` is the account _id of the account to be password changed.
+PUT to `/api/account/change-password/:account_id` where `:account_id` is the account _id of the account to be password changed.
 Request body:
 ```
 {
