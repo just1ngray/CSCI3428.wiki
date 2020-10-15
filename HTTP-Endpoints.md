@@ -9,6 +9,7 @@ The `request header` should contain a key-value pair: `x-auth-token: JWT` where 
 
 # /api/account
 ### /login
+Login and receive a JSONWebToken.  
 POST to `/api/account/login` and send the request body:
 ```
 { 
@@ -23,6 +24,7 @@ POST to `/api/account/login` and send the request body:
 | 404 | Account not found. | No account is found by that email |
 
 ### /change-credentials/:account_id
+Change your account's name, email, or password.  
 POST to `/api/account/change-password/:account_id` where `:account_id` is the account _id of the account to be password changed.
 Request body:
 ```
