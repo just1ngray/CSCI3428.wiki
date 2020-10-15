@@ -22,18 +22,20 @@ POST to `/api/account/login` and send the request body:
 | 403 | Wrong password. | The wrong password was supplied |
 | 404 | Account not found. | No account is found by that email |
 
-### /change-password/:account_id
+### /change-credentials/:account_id
 POST to `/api/change-password/:account_id` where `:account_id` is the account _id of the account to be password changed.
 Request body:
 ```
 {
   currentPW: String,
-  newPW: String
+  newPW: String | undefined,
+  newEmail: String | undefined
 }
 ```
 | Status | Message | Description |
 | ------ | ------- | ----------- |
 | 200 | Ok. | JSONWebToken is sent in response body |
 | 400 | X is not a valid Mongo ObjectID | X is not a valid ObjectID |
+| 400 | Could not save. E | Could not save due to error message E |
 | 403 | Wrong current password. | The wrong password was supplied in the body.currentPW field |
 | 404 | Account not found. | No account is found by that _id |
