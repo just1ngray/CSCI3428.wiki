@@ -42,3 +42,21 @@ Request body:
 | 400 | Could not save. E | Could not save due to error message E |
 | 403 | Wrong current password. | The wrong password was supplied in the body.currentPW field |
 | 404 | Account not found. | No account is found by that _id |
+
+# /api/specialist
+### /sign-up
+Sign up a new specialist environment.  
+POST `/api/specialist/sign-up`  
+Request body:
+```
+{
+  email: String,
+  password: String,
+  name: String
+}
+```
+| Status | Message | Description |
+| ------ | ------- | ----------- |
+| 200 | Ok. | The specialist account can now be logged into using the provided email/password credentials |
+| 400 | Email needs to be unique. | Some account is already registered with that email address |
+| 400 | X | Some error X |
