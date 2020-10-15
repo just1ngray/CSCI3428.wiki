@@ -29,7 +29,8 @@ Request body:
 {
   currentPW: String,
   newPW: String | undefined,
-  newEmail: String | undefined
+  newEmail: String | undefined,
+  newName: String | undefined
 }
 ```
 | Status | Message | Description |
