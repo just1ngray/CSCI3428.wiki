@@ -106,3 +106,21 @@ Gets all emails in the account's sent mail.
 | Status | Message | Description |
 | ------ | ------- | ----------- |
 | 200 | Ok. | The email document list (-bcc, +flags) |
+
+### POST /api/email (A)
+Send an email.  
+Request body:
+```
+{
+  subject: String,
+  body: String,
+  from: { name: String, email: String } | undefined, // undefined for default
+  to: [{ name: String, email: String }],
+  cc: [{ name: String, email: String }],
+  bcc: [{ name: String, email: String }]
+}
+```
+| Status | Message | Description |
+| ------ | ------- | ----------- |
+| 200 | Ok. | The email document |
+| 400 | X | Error X |
