@@ -65,5 +65,6 @@ Deletes a student and their account from the authorized specialist's environment
 | ------ | ------- | ----------- |
 | 200 | Ok. | The student and their associated account have been deleted |
 | 400 | X | Some error X when attempting to delete the student and their account |
+| 403 | Students cannot delete students. | Only specialists can delete students |
 | 403 | No permission to delete that student. | You cannot delete a student or their account unless you are their specialist |
 | 404 | Student [account] not found. | The student or their account could not be found |
