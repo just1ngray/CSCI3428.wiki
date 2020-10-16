@@ -84,3 +84,13 @@ Deletes a student and their account from the authorized specialist's environment
 | 403 | You must be a specialist. | Only specialists can delete students |
 | 403 | No permission to delete that student. | You cannot delete a student or their account unless you are their specialist |
 | 404 | Student [account] not found. | The student or their account could not be found |
+
+# /api/email
+### GET /api/email/:email_id (A)
+Gets a single email document. Where `email_id` is the _id of the email to retrieve.
+| Status | Message | Description |
+| ------ | ------- | ----------- |
+| 200 | Ok. | The email document (-bcc, +flags) |
+| 400 | Invalid email_id X | The specified email_id is not a Mongo ObjectID |
+| 403 | No permission to view. | Your account does not have that email in it's inbox or sent property |
+| 404 | Email with _id=X not found. | That email does not exist |
