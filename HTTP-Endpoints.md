@@ -8,9 +8,9 @@ The `request header` should contain a key-value pair: `x-auth-token: JWT` where 
 | 404 | Authorized, but not found. | The JWT is valid, but references an account _id that does not exist |
 
 # /api/account
-### /login
+### POST /api/account/login
 Login and receive a JSONWebToken.  
-POST to `/api/account/login` and send the request body:
+Request body:
 ```
 { 
   username: String, 
@@ -23,9 +23,8 @@ POST to `/api/account/login` and send the request body:
 | 403 | Wrong password. | The wrong password was supplied |
 | 404 | Account not found. | No account is found by that email |
 
-### /change-credentials/:account_id
-Change your account's name, email, or password.  
-PUT to `/api/account/change-password/:account_id` where `:account_id` is the account _id of the account to be password changed.
+### PUT /api/account/change-credentials/:account_id
+Change your account's name, email, or password. Where `:account_id` is the account _id of the account to be password changed.  
 Request body:
 ```
 {
@@ -44,9 +43,8 @@ Request body:
 | 404 | Account not found. | No account is found by that _id |
 
 # /api/specialist
-### /sign-up
+### POST /api/specialist/sign-up
 Sign up a new specialist environment.  
-POST `/api/specialist/sign-up`  
 Request body:
 ```
 {
@@ -60,3 +58,12 @@ Request body:
 | 200 | Ok. | The specialist account can now be logged into using the provided email/password credentials |
 | 400 | Email needs to be unique. | Some account is already registered with that email address |
 | 400 | X | Some error X |
+
+### DELETE /api/specialist/student/:student_id (A)
+Deletes a student and their account from the authorized specialist's environment. Where `student_id` is the _id of the student document to delete.  
+| Status | Message | Description |
+| ------ | ------- | ----------- |
+| 200 | Ok. | The student and their associated account have been deleted |
+| 400 | X | Some error X when attempting to delete the student and their account |
+| 403 | No permission to delete that student. | You cannot delete a student or their account unless you are their specialist |
+| 404 | Student [account] not found. | The student or their account could not be found |
