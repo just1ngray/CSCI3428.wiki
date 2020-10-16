@@ -94,3 +94,15 @@ Gets a single email document. Where `email_id` is the _id of the email to retrie
 | 400 | Invalid email_id X | The specified email_id is not a Mongo ObjectID |
 | 403 | No permission to view. | Your account does not have that email in it's inbox or sent property |
 | 404 | Email with _id=X not found. | That email does not exist |
+
+### GET /api/email/inbox (A)
+Gets all emails in the account's inbox.
+| Status | Message | Description |
+| ------ | ------- | ----------- |
+| 200 | Ok. | The email document list (-bcc, +flags) |
+
+### GET /api/email/sent (A)
+Gets all emails in the account's sent mail.
+| Status | Message | Description |
+| ------ | ------- | ----------- |
+| 200 | Ok. | The email document list (-bcc, +flags) |
