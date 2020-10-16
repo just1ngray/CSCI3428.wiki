@@ -59,12 +59,28 @@ Request body:
 | 400 | Email needs to be unique. | Some account is already registered with that email address |
 | 400 | X | Some error X |
 
+### POST /api/specialist/student (A)
+Create a new student account managed by a specialist.  
+Request body:
+```
+{
+  name: String,
+  email: String, // unique
+  password: String | undefined // undefined for default "autismns"
+}
+```
+| Status | Message | Description |
+| ------ | ------- | ----------- |
+| 200 | Ok. | Student _id and account _id sent in response |
+| 400 | X | Some error X when attempting to delete the student and their account |
+| 403 | You must be a specialist. | Only specialists can delete students |
+
 ### DELETE /api/specialist/student/:student_id (A)
 Deletes a student and their account from the authorized specialist's environment. Where `student_id` is the _id of the student document to delete.  
 | Status | Message | Description |
 | ------ | ------- | ----------- |
 | 200 | Ok. | The student and their associated account have been deleted |
 | 400 | X | Some error X when attempting to delete the student and their account |
-| 403 | Students cannot delete students. | Only specialists can delete students |
+| 403 | You must be a specialist. | Only specialists can delete students |
 | 403 | No permission to delete that student. | You cannot delete a student or their account unless you are their specialist |
 | 404 | Student [account] not found. | The student or their account could not be found |
