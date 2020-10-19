@@ -124,3 +124,14 @@ Request body:
 | ------ | ------- | ----------- |
 | 200 | Ok. | The email document |
 | 400 | X | Error X |
+
+### DELETE /api/email/:box/:email_id (A)
+Delete an email from an account's 'inbox' | 'sent' (box). Where `box` is either `inbox` or `sent`, and `email_id` is the _id of the email you're deleting.
+```
+| Status | Message | Description |
+| ------ | ------- | ----------- |
+| 200 | Ok. | The email document that was removed from your `box` |
+| 400 | Incorrect box parameter. Try either 'inbox' or 'sent'. | Parameter `box` should be either `inbox` or `sent` |
+| 400 | Email id parameter is invalid. | `email_id` parameter needs to be a valid Mongo ObjectID |
+| 400 | X | Error X |
+| 404 | Email doesn't exist in your mailbox. | The supplied email and box combination does not match an email in your account |
