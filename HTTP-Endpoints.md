@@ -129,7 +129,6 @@ Request body:
 
 ### DELETE /api/email/:box/:email_id (A)
 Delete an email from an account's 'inbox' | 'sent' (box). Where `box` is either `inbox` or `sent`, and `email_id` is the _id of the email you're deleting.
-```
 | Status | Message | Description |
 | ------ | ------- | ----------- |
 | 200 | Ok. | The email document that was removed from your `box` |
