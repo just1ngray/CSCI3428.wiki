@@ -1,3 +1,5 @@
+All requests should be directed to port `3385`; since as of #30, `3384` is dedicated to the Next JS server.
+
 # Authorize
 Requests marked with (A) require authorization to execute the proper code.  
 The `request header` should contain a key-value pair: `x-auth-token: JWT` where JWT is the JSONWebToken obtained from the `/api/account/login` endpoint.
