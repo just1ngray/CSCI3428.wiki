@@ -1,4 +1,25 @@
-All requests should be directed to port `3385`; since as of #30, `3384` is dedicated to the Next JS server.
+All requests should be directed to port `3385`; since as of #30, `3384` is dedicated to the Next JS server.  
+#### Example:
+```
+import axios from 'axios';
+import { useState, useEffect } from 'react';
+import serverUrl from './somewhere.js'; // this may be helpful
+
+export default function SomeComponent(...) {
+  const [data, setData] = useState(null);
+  useEffect(() => {
+    axios.get("http://ugdev.cs.smu.ca:3385/api/...", ...) // could be `${serverUrl}/api/...` instead
+      .then(res => {
+        setData(res.body);
+      })
+      .catch(err => {...});
+  }, []);
+
+  return (
+    JSX
+  );
+}
+```
 
 # Authorize
 Requests marked with (A) require authorization to execute the proper code.  
