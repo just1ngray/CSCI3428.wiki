@@ -42,7 +42,7 @@ Request body:
 ```
 | Status | Message | Description |
 | ------ | ------- | ----------- |
-| 200 | Ok. | JSONWebToken is sent in response body |
+| 200 | Ok. | Response body as { token: JSONWebToken, childType: "specialist" | "student" } |
 | 403 | Wrong password. | The wrong password was supplied |
 | 404 | Account not found. | No account is found by that email |
 
