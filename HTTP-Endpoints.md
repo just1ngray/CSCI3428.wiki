@@ -132,15 +132,21 @@ Gets all emails in the account's sent mail.
 
 ### POST /api/email (A)
 Send an email.  
+Contact information for identifying accounts (to, cc, bcc) is filled as "best" as possible. Here are the ordered rules:
+* If `account` is defined, it will fill in missing information
+* If `email` is defined, it will attempt to match the address to an existing account and fill the missing information appropriately
+* If `email` doesn't match an account, then it will be considered an empty recipient, since there's no account to receive the email  
+
+From information is filled similarly, however the entire field can be left `undefined` to use the authorized account's default `name` and `email` address.  
 Request body:
 ```
 {
   subject: String,
   body: String,
   from: { name: String, email: String } | undefined, // undefined for default
-  to: [{ name: String, email: String }],
-  cc: [{ name: String, email: String }],
-  bcc: [{ name: String, email: String }]
+  to: [{ name: String | undefined, email: String, account: String | undefined }],
+  cc: [{ name: String | undefined, email: String, account: String | undefined  }],
+  bcc: [{ name: String | undefined, email: String, account: String | undefined  }]
 }
 ```
 | Status | Message | Description |
