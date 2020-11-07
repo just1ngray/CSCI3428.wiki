@@ -5,6 +5,7 @@ Formatted and ID'd requirements here
 
 ***
 
+# Disregard these brainstorm items for now:
 Append any additional requirements below in this triage:
 
 1. Student should be presented with confirmation questions to ensure all steps in a procedure are met.
