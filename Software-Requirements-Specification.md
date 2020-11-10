@@ -1,7 +1,6 @@
 This document should contain a list of software requirements.
 ***
-### Dictionary _(All possibly misunderstood words and phrases are to be defined in exactly one place. So you will need a DICTIONARY in your software 
-                 requirements specification. From SRS1 slides)_
+### Dictionary _(All possibly misunderstood words and phrases are to be defined in exactly one place. So you will need a DICTIONARY in your software requirements specification. From SRS1 slides)_
 
 ### Account Management _(Justin)_
 > Note that these are NOT finished.
