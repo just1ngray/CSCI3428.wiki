@@ -2,6 +2,9 @@ This document should contain a list of software requirements.
 ***
 ### Dictionary _("All possibly misunderstood words and phrases are to be defined in exactly one place. So you will need a DICTIONARY in your software requirements specification." From SRS1 slides)_
 >For example: Pitch – The angle of the aircraft along its length in the vertical plane.
+* User: anyone using the system, both student and specialist.
+* Specialist: an Autism NS employee who helps students with autism.
+* Specialist Control Panel: the page where a specialist can add and remove student accounts under their management.
 
 ### Acronyms 
 > For example: MCAS – Maneuvering Characteristics Augmentation System
