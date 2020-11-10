@@ -19,5 +19,8 @@ This document should contain a list of software requirements.
 9. After logging in, all pages will have a logout button to sign out of the current account.
 10. Logging out will delete all secure local data saved by the application.
 
+### Composing an Email _(Jay)_
+> Will be added today
+
 ### Next Section _(Unclaimed)_
 11. Etc.
