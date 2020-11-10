@@ -1,12 +1,10 @@
 This document should contain a list of software requirements.
 ***
 ### Dictionary _("All possibly misunderstood words and phrases are to be defined in exactly one place. So you will need a DICTIONARY in your software requirements specification." From SRS1 slides)_
-For example: 
-Pitch – The angle of the aircraft along its length in the vertical plane.
+>For example: Pitch – The angle of the aircraft along its length in the vertical plane.
 
 ### Acronyms 
-For example:
-MCAS – Maneuvering Characteristics Augmentation System
+> For example: MCAS – Maneuvering Characteristics Augmentation System
 
 ### Account Management _(Justin)_
 > Note that these are NOT finished.
