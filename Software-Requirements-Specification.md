@@ -1,22 +1,18 @@
 This document should contain a list of software requirements.
 ***
 
-Formatted and ID'd requirements here
+### Account Management _(Justin)_
+> Note that these are NOT finished.
+1. Autism NS specialists should be able to create an unlimited number of specialist accounts.
+2. Each specialist account can manage zero or more student accounts.
+3. Student accounts must be managed by a specialist, and can be created and deleted from the specialist's control panel.
+4. To create an account, users must specify two secure question/answer combinations in case they later need to reset their password.
+5. Users can reset their password by correctly answering both security questions.
+6. Users can login using an email and password combination (due to the closed-nature of this application, users do not have to own their registering email address on a real-life email server).
+7. Pages requiring a user to be logged in will redirect to the login page if the user is not currently logged in.
+8. Once users have successfully logged in, secure credentials will be saved locally and sent with subsequent requests.
+9. After logging in, all pages will have a logout button to sign out of the current account.
+10. Logging out will delete all secure local data saved by the application.
 
-***
-
-# Disregard these brainstorm items for now:
-Append any additional requirements below in this triage:
-
-1. Student should be presented with confirmation questions to ensure all steps in a procedure are met.
-1. Confirmation questions should be individually check-able.
-1. Students should be able to compose email bodies using prompts in the same text-area. Body should have labels for greeting, body, and salutation.
-1. Labels such as greeting, body, and salutation should have a hover-able message to explain the label better.
-1. Unread emails should be bolded to indicate if the user should click the email.
-1. Users should be able to add contacts to their account.
-1. The specialist should be able to send emails from any email address, and receive all emails from student addresses.
-1. One specialist should be able to manage one or more student accounts.
-1. The front-end design should be similar to Outlook’s interface.
-1. All emails sent from a student will be directed to their corresponding specialist.
-1. The application should be responsive and work on both mobile and desktop devices.
-1. All users of the application should have to login before accessing any of their features.
+### Next Section _(Unclaimed)_
+11. Etc.
