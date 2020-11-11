@@ -24,6 +24,68 @@ This document should contain a list of software requirements.
 
 ### Composing an Email _(Jay)_
 > Will be added today
+Req 1) A user shall navigate to the Compose page by clicking the "Compose" button present on Sent 
+       Items and Inbox page.
+
+Req 2) A user shall be able to compose and send emails using the Compose page.
+
+Req 3) Compose page shall contain required fields to write an email. 
+
+	Req 3.1) "To" field shall be present for entering one email ID of the person whom the
+ 	     	 the user wants to send an email to.
+
+	Req 3.2) "CC" field shall be present where the user enters additional email IDs to whom 
+		 the email should be sent.
+
+	Req 3.3) "Subject" field shall be present where the user enters the subject of the email 
+             	 being composed.
+
+	Req 3.4) The body of the email shall be split and displayed as 3 parts that are 
+            	 Greetings, Message, and Closing.
+
+		Req 3.4.1) "Greeting" field shall be present and used to enter a greeting to 
+                       	   email receiver/s.
+
+		Req 3.4.2) "Message" field shall be present and used by the user to write the
+                       	   the message of the email.
+
+		Req 3.4.3) "Closing" field shall be present and used to write a closing 
+                           salutation of the email.
+
+Req 4) After the user has finished composing the email, the user shall be able to check all the 
+       fields are filled in correctly, using checkboxes.
+
+	Req 4.1) A checkbox to be checked by the user, shall be present for the To field in 
+		 Req 3.1. 
+
+	Req 4.2) A checkbox to be checked by the user, shall be present for the CC field in
+		 Req 3.2.
+
+	Req 4.3) A checkbox to be checked by the user, shall be present for the Subject field in 
+		 Req 3.3.
+
+	Req 4.4) A checkbox to be checked by the user, shall be present for the Body field in
+		 Req 3.4. 
+
+Req 5) The Send button present on the compose page should be unclickable if any checkboxes in 
+       Req 4 is unchecked.
+
+Req 6) A message is displayed above the send button in Req 5, prompting the user to check the 
+       unchecked checkbox.
+
+Req 7) In case at least one checkbox is unchecked, the message in Req 6 shall prompt the user to
+       check the first unchecked checkbox in Req 4 on the compose page in Req 2.
+
+Req 8) Once a checkbox in Req 4 is checked, it should disappear.   
+
+Req 9) Only if all the checkboxes in Req 4 associated with all the fields are checked, user
+       is able to send the email.
+
+Req 10) A "Back" button shall be present on the compose page for the user to navigate to 
+	previous page.
+
+Req 11) A "Help" button shall be present on the compose page which shall navigate the user to 
+	help page when clicked.  
 
 ### Next Section _(Unclaimed)_
-11. Etc.
+1.  Etc.
