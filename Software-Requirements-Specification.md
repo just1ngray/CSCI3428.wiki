@@ -2,9 +2,16 @@ This document should contain a list of software requirements.
 ***
 ### Dictionary _("All possibly misunderstood words and phrases are to be defined in exactly one place. So you will need a DICTIONARY in your software requirements specification." From SRS1 slides)_
 >For example: Pitch – The angle of the aircraft along its length in the vertical plane.
+
 * User: anyone using the system, both student and specialist.
 * Specialist: an Autism NS employee who helps students with autism.
 * Specialist Control Panel: the page where a specialist can add and remove student accounts under their management.
+* Compose: write
+* Navigate: travel over
+* Checkbox: checkbox is a GUI widget that permits the user to make a binary choice, 
+            i.e. a choice between one of two possible mutually exclusive options. For example, 
+            the user may have to answer 'yes' or 'no' on a simple yes/no question. Checkboxes 
+            are shown as ☐ when unchecked, ☑ or ☒ when checked.
 
 ### Acronyms 
 > For example: MCAS – Maneuvering Characteristics Augmentation System
@@ -42,7 +49,7 @@ Req 3) Compose page in Req 2 shall contain the required fields to write an email
              	 being composed.
 
 	Req 3.4) The body of the email shall be split and displayed as 3 parts that are 
-            	 Greetings, Message, and Closing.
+            	 Greeting, Message, and Closing.
 
 		Req 3.4.1) "Greeting" field shall be present and used to enter a greeting to 
                        	   email receiver/s.
@@ -82,10 +89,13 @@ Req 8) Once a checkbox in Req 4 is checked, it should disappear.
 Req 9) Only if all the checkboxes in Req 4 associated with all the fields are checked, user
        is able to send the email.
 
-Req 10) A "Back" button shall be present on the compose page for the user to navigate to 
+Req 10) Once Req 9 is fulfilled, the Send button actually sends the email to the email IDs in
+        the To field in Req 3.1 and the CC field in Req 3.2.
+
+Req 11) A "Back" button shall be present on the compose page for the user to navigate to 
 	previous page.
 
-Req 11) A "Help" button shall be present on the compose page which shall navigate the user to 
+Req 12) A "Help" button shall be present on the compose page which shall navigate the user to 
 	help page when clicked.  
 
 ### Next Section _(Unclaimed)_
