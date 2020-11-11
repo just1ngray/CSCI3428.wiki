@@ -23,7 +23,8 @@ This document should contain a list of software requirements.
 10. Logging out will delete all secure local data saved by the application.
 
 ### Composing an Email _(Jay)_
-> Will be added today
+> Will be added today.
+
 Req 1) A user shall navigate to the Compose page by clicking the "Compose" button present on Sent 
        Items and Inbox page.
 
