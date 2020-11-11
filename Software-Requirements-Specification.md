@@ -30,7 +30,7 @@ Req 1) A user shall navigate to the Compose page by clicking the "Compose" butto
 
 Req 2) A user shall be able to compose and send emails using the Compose page.
 
-Req 3) Compose page shall contain required fields to write an email. 
+Req 3) Compose page in Req 2 shall contain the required fields to write an email. 
 
 	Req 3.1) "To" field shall be present for entering one email ID of the person whom the
  	     	 the user wants to send an email to.
@@ -50,7 +50,7 @@ Req 3) Compose page shall contain required fields to write an email.
 		Req 3.4.2) "Message" field shall be present and used by the user to write the
                        	   the message of the email.
 
-		Req 3.4.3) "Closing" field shall be present and used to write a closing 
+		Req 3.4.3) "Closing" field shall be present and used to write the closing 
                            salutation of the email.
 
 Req 4) After the user has finished composing the email, the user shall be able to check all the 
@@ -74,7 +74,7 @@ Req 5) The Send button present on the compose page should be unclickable if any 
 Req 6) A message is displayed above the send button in Req 5, prompting the user to check the 
        unchecked checkbox.
 
-Req 7) In case at least one checkbox is unchecked, the message in Req 6 shall prompt the user to
+Req 7) In case, at least one checkbox is unchecked, the message in Req 6 shall prompt the user to
        check the first unchecked checkbox in Req 4 on the compose page in Req 2.
 
 Req 8) Once a checkbox in Req 4 is checked, it should disappear.   
