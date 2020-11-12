@@ -79,6 +79,7 @@ Request body:
 {
   email: String,
   password: String,
+  security: [{ question: String, answer: String }],
   name: String
 }
 ```
@@ -95,7 +96,8 @@ Request body:
 {
   name: String,
   email: String, // unique
-  password: String | undefined // undefined for default "autismns"
+  password: String | undefined // undefined for default "autismns",
+  security: [{ question: String, answer: String }]
 }
 ```
 | Status | Message | Description |
