@@ -51,7 +51,8 @@ Change your account's name, email, or password. Where `:account_id` is the accou
 Request body:
 ```
 {
-  currentPW: String,
+  currentPW: String | undefined,
+  security: [{ question: String, answer: String }] | undefined,
   newPW: String | undefined,
   newEmail: String | undefined,
   newName: String | undefined
@@ -62,7 +63,7 @@ Request body:
 | 200 | Ok. | JSONWebToken is sent in response body |
 | 400 | X is not a valid Mongo ObjectID | X is not a valid ObjectID |
 | 400 | Could not save. E | Could not save due to error message E |
-| 403 | Wrong current password. | The wrong password was supplied in the body.currentPW field |
+| 403 | Not authorized. | The wrong password was supplied in the body.currentPW field or security questions were not verified |
 | 404 | Account not found. | No account is found by that _id |
 
 # /api/specialist
