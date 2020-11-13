@@ -97,5 +97,23 @@ Req 21) A "Back" button shall be present on the compose page for the user to nav
 Req 22) A "Help" button shall be present on the compose page which shall navigate the user to 
 	help page when clicked.  
 
+### Inbox _(Bivash)_
+> Note: I will be editing these sentences.
+
+23. Inbox page is the first page after log in where use lands in
+24. All the emails sent by other users will be displayed as a list on the Inbox page
+25. There will be a search bar on the inbox page that allows Students and Specialists to filter the emails based on the 
+    users email address
+26. Users shall navigate to the Sent Items, Compose, or Help page by clicking the Sent Items, Compose or Help button 
+    respectively present at the bottom of the page
+27. User shall delete the email present in the inbox by clicking the delete button
+28.
+29.
+30.
+31.
+32. There will be a dropdown input in the compose page for the Student and Admin systems “To” field, containing preloaded 
+    sent email addresses
+
+
 ### Next Section _(Unclaimed)_
-23.  Etc.
+33.  Etc.
