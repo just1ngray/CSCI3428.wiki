@@ -107,10 +107,10 @@ Req 22) A "Help" button shall be present on the compose page which shall navigat
 26. Users shall navigate to the Sent Items, Compose, or Help page by clicking the Sent Items, Compose or Help button 
     respectively present at the bottom of the page
 27. User shall delete the email present in the inbox by clicking the delete button
-28.
-29.
-30.
-31.
+28. User shall log out by clicking on the logout button at the top of the page
+29. When clicked on each email, the user will be directed to view the email page
+30. User shall create a new email by clicking on the new Mail tab at the top bar or at the compose button at the button
+31. When clicking on the home button user stays on the same page 
 32. There will be a dropdown input in the compose page for the Student and Admin systems “To” field, containing preloaded 
     sent email addresses
 
