@@ -99,27 +99,20 @@ Req 22) A "Help" button shall be present on the compose page which shall navigat
 
 ### User's Inbox _(Bivash)_
 
-[23] When users enter valid email and password in [6], they are directed to the inbox page.
-[24] All the emails received by a user will be displayed as a list on the inbox page.
-[25] Each page will display a list of 20 emails.  
-[26.1] Each email list displays the user name, user email, and the subject of an email.
-[26.2] When clicked on each email of the list, the body of an email is displayed to the user.
-[27] There will be a search bar at the top of the inbox page that allows students and specialists to filter the 
-     emails based on the user's email address.
-[28.1] There will be a favourite button at the end of each email list which allows user to mark an email as 
-       important.
-[28.2] There will be a delete button at the end of each email list which allows user to delete an email from 
-       the inbox page.
-[29.1] User shall navigate to the sent items page to view all the previously sent emails by clicking on Sent 
-       Items button located at the bottom of the page or by clicking on the Sent Mail tab at the top bar.
-[29.2] User shall navigate to the compose page to create a new email by clicking on the Compose button at the 
-       bottom of the page or by clicking on the New Mail tab at the top bar.
-[29.3] User shall navigate to the Help page to find helpful resources regarding our application by clicking on 
-       the Help button at the bottom of the page.
-[30] User shall log out of the email system by clicking on the logout button located at the top of the page.
-[31] When clicking on the home button, users stay on the same page.
-[32] There is a dropdown input in [13.1] which contains the preloaded email address of the person who has 
-     been emailed before.
+23. When users enter valid email and password in [6], they are directed to the inbox page.
+24. All the emails received by a user will be displayed as a list on the inbox page.
+25. Each page will display a list of 20 emails.
+26.1. Each email list displays the user name, user email, and the subject of an email.
+26.2. When clicked on each email of the list, the body of an email is displayed to the user.
+27. There will be a search bar at the top of the inbox page that allows students and specialists to filter the emails based on the user's email address.
+28.1. There will be a favourite button at the end of each email list which allows user to mark an email as important.
+28.2. There will be a delete button at the end of each email list which allows user to delete an email from the inbox page.
+29.1. User shall navigate to the sent items page to view all the previously sent emails by clicking on Sent Items button located at the bottom of the page or by clicking on the Sent Mail tab at the top bar.
+29.2. User shall navigate to the compose page to create a new email by clicking on the Compose button at the bottom of the page or by clicking on the New Mail tab at the top bar.
+29.3. User shall navigate to the Help page to find helpful resources regarding our application by clicking on the Help button at the bottom of the page.
+30. User shall log out of the email system by clicking on the logout button located at the top of the page.
+31. When clicking on the home button, users stay on the same page.
+32. There is a dropdown input in [13.1] which contains the preloaded email address of the person who has been emailed before.
 
 
 ### Viewing Email _(Tiffany)_
