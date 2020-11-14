@@ -117,22 +117,22 @@ Req 22) A "Help" button shall be present on the compose page which shall navigat
 
 
 ### Viewing Email _(Tiffany)_
-33)  A user shall navigate to an email by clicking on one while in their inbox.
-34) A user may view details of the email
-     34.1) The user may view who the email is from in the "From" field
-     34.2) The user may view who the email was to in the "To" field
-     34.3) The user may view who received the carbon copy of the email in the "CC" field
-     34.4) The user may view the subject in the "Subject" field
-     34.5) The user may read the contents of the email in the "Body" field
-35) The user may reply to the chosen email by clicking the "Reply" button
-36) The user may return to their inbox by clicking the "Back" button.
-     36.1) The user may also return to their inbox by clicking "Home" at the top of the page
-37) The user may seek info on writing emails by clicking the "Help" button
-38) The user may create an email unrelated to the one they are viewing by clicking the "New Mail" button at the top of the page
-39) The user may view the mail they've sent by clicking the "Sent Mail" button at the top of the page
-40) The user may log out of their account by clicking the "Log Out" button at the top of the page
-41) If the text fields are too small to view all of the information in the email, the user may increase the text field size by clicking the lower right corner of the box and dragging their mouse down
-42) The user may delete the message by clicking the "Delete" button (**Will this be implemented?**)
+33. A user shall navigate to an email by clicking on one while in their inbox.
+34. A user may view details of the email<br>  
+    34.1 The user may view who the email is from in the "From" field <br>
+    34.2 The user may view who the email was to in the "To" field <br>
+    34.3 The user may view who received the carbon copy of the email in the "CC" field <br>
+    34.4 The user may view the subject in the "Subject" field <br>
+    34.5 The user may read the contents of the email in the "Body" field
+35. The user may reply to the chosen email by clicking the "Reply" button
+36. The user may return to their inbox by clicking the "Back" button. <br>
+    36.1 The user may also return to their inbox by clicking "Home" at the top of the page
+37. The user may seek info on writing emails by clicking the "Help" button
+38. The user may create an email unrelated to the one they are viewing by clicking the "New Mail" button at the top of the page
+39. The user may view the mail they've sent by clicking the "Sent Mail" button at the top of the page
+40. The user may log out of their account by clicking the "Log Out" button at the top of the page
+41. If the text fields are too small to view all of the information in the email, the user may increase the text field size by clicking the lower right corner of the box and dragging their mouse down
+42. The user may delete the message by clicking the "Delete" button
 
 ### to be continued... _(Unclaimed)_
 43. etc
