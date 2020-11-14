@@ -28,6 +28,7 @@ This document should contain a list of software requirements.
 8. Once users have successfully logged in, secure credentials will be saved locally and sent with subsequent requests.
 9. After logging in, all pages will have a logout button to sign out of the current account.
 10. Logging out will delete all secure local data saved by the application.
+![Use Case Diagram: Account Management by Justin](https://user-images.githubusercontent.com/57203324/99155539-0cb06e00-268f-11eb-90cd-39d2a54c3b20.png)
 
 ### Composing an Email _(Jay)_
 
