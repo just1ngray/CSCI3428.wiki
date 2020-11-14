@@ -30,25 +30,13 @@ This document should contain a list of software requirements.
 ![Use Case Diagram: Account Management by Justin](https://user-images.githubusercontent.com/57203324/99155539-0cb06e00-268f-11eb-90cd-39d2a54c3b20.png)
 
 ### Composing an Email _(Jay)_
-
-Req 11) A user shall navigate to the Compose page by clicking the "Compose" button present on Sent 
-       Items and Inbox page.
-
-Req 12) A user shall be able to compose and send emails using the Compose page.
-
-Req 13) Compose page in Req 2 shall contain the required fields to write an email. 
-
-	Req 13.1) "To" field shall be present for entering one email ID of the person whom the
- 	     	 the user wants to send an email to.
-
-	Req 13.2) "CC" field shall be present where the user enters additional email IDs to whom 
-		 the email should be sent.
-
-	Req 13.3) "Subject" field shall be present where the user enters the subject of the email 
-             	 being composed.
-
-	Req 13.4) The body of the email shall be split and displayed as 3 parts that are 
-            	 Greeting, Message, and Closing.
+11. A user shall navigate to the Compose page by clicking the "Compose" button present on Sent Items and Inbox page.
+12. A user shall be able to compose and send emails using the Compose page.
+13. Compose page in Req 2 shall contain the required fields to write an email.  
+    13.1. "To" field shall be present for entering one email ID of the person whom the the user wants to send an email to.  
+    13.2. "CC" field shall be present where the user enters additional email IDs to whom the email should be sent.  
+    13.3. "Subject" field shall be present where the user enters the subject of the email being composed.  
+    13.4. The body of the email shall be split and displayed as 3 parts that are Greeting, Message, and Closing.
 
 		Req 13.4.1) "Greeting" field shall be present and used to enter a greeting to 
                        	   email receiver/s.
