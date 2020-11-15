@@ -37,9 +37,9 @@ This document should contain a list of software requirements.
     13.2. The "CC" field shall be present where the user enters additional email IDs to whom the email should be sent.   
     13.3. The "Subject" field shall be present where the user enters the subject of the email being composed.   
     13.4. The body of the email shall be split and displayed as 3 parts that are Greeting, Message, and Closing.  
-        13.4.1) "Greeting" field shall be present and used to enter a greeting to email receiver/s.  
-	13.4.2) "Message" field shall be present and used by the user to write the message of the email.  
-	13.4.3) "Closing" field shall be present and used to write the closing salutation of the email.  
+        13.4.1 "Greeting" field shall be present and used to enter a greeting to email receiver/s.  
+	13.4.2 "Message" field shall be present and used by the user to write the message of the email.  
+	13.4.3 "Closing" field shall be present and used to write the closing salutation of the email.  
 14. The Send button present on the Compose page in 12 should be unclickable if any checkboxes in 17 are unchecked.  
 15. Only if all the checkboxes in 17 associated with all the fields are checked, the user is able to send the email.  
 16. Once 15 is fulfilled, the Send button actually sends the email to the email IDs in the To field in 13.1 and the CC field in 13.2, when clicked.  
