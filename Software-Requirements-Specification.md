@@ -128,21 +128,21 @@ Req 22) A "Help" button shall be present on the compose page which shall navigat
 
 ### Send Items... _(Nikhil)_
 43. A user can direct themselves to send Items by just clicking on the button of sent items in Inbox.
-44. A user can see the details about:
-     44.1  To whom the user send the email.
-     44.2 what the subject of the email.
-     44.3 what the body/message of the email.
-45. A user have an option to keep it or delete it as per his/her requirements.
-   45.1.  Delete button will help them to clean a memory.
-46. User can navigate by clicking some bar button
-     46.1 Home button direct them to Inbox page.
-     46.2 New email will direct them to composing page.
-     46.3 Sent mail will direct them to home page(sent items page).
-     46.4 User can logout after finish working/searching.
-47. On bottom there are 3 buttons which have same role as a bar.
-    47.1 Inbox green button will take them to Inbox page where they can check all coming emails.
-    47.2 compose will take to other window where they can compose email/message and send to there email list.
-    47.3 Help button will tell them how to use the page.
+44. A user can see the details about:<br>
+     44.1  To whom the user send the email.<br>
+     44.2 what the subject of the email.<br>
+     44.3 what the body/message of the email.<br>
+45. A user have an option to keep it or delete it as per his/her requirements.<br>
+   45.1.  Delete button will help them to clean a memory.<br>
+46. User can navigate by clicking some bar button<br>
+     46.1 Home button direct them to Inbox page.<br>
+     46.2 New email will direct them to composing page.<br>
+     46.3 Sent mail will direct them to home page(sent items page).<br>
+     46.4 User can logout after finish working/searching.<br>
+47. On bottom there are 3 buttons which have same role as a bar.<br>
+    47.1 Inbox green button will take them to Inbox page where they can check all coming emails.<br>
+    47.2 compose will take to other window where they can compose email/message and send to there email list.<br>
+    47.3 Help button will tell them how to use the page.<br>
 48. If there is no email the send item will display "you have no emails in your mailbox!".
 49. Search bar is there where user can find pervious sent email by just searching the other user email.
 50. Logging out is the option for all user to close the email system window.
