@@ -133,7 +133,7 @@ Req 22) A "Help" button shall be present on the compose page which shall navigat
      44.2 what the subject of the email.
      44.3 what the body/message of the email.
 45. A user have an option to keep it or delete it as per his/her requirements.
-   45.1 Delete button will help them to clean a memory.
+   45.1.  Delete button will help them to clean a memory.
 46. User can navigate by clicking some bar button
      46.1 Home button direct them to Inbox page.
      46.2 New email will direct them to composing page.
