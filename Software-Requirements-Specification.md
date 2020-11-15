@@ -100,6 +100,7 @@ Req 22) A "Help" button shall be present on the compose page which shall navigat
 30. Users shall log out of the email system by clicking on the logout button located at the top of the page.
 31. When clicking on the home button, users stay on the same page.
 32. There is a dropdown input in [13.1] which contains the preloaded email address of the person who has been emailed before.
+
 ![UseCaseDiagram-UsersInbox-Bivash](https://user-images.githubusercontent.com/36802916/99161697-3be4d080-26cb-11eb-9f6d-2bade4bb2417.png)
 
 ### Viewing Email _(Tiffany)_
