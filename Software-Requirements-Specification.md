@@ -133,6 +133,7 @@ Req 22) A "Help" button shall be present on the compose page which shall navigat
 40. The user may log out of their account by clicking the "Log Out" button at the top of the page
 41. If the text fields are too small to view all of the information in the email, the user may increase the text field size by clicking the lower right corner of the box and dragging their mouse down
 42. The user may delete the message by clicking the "Delete" button
+![Tiffany's Use Case Diagram](https://github.com/just1ngray/CSCI3428/issues/56)
 
 ### to be continued... _(Unclaimed)_
 43. etc
