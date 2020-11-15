@@ -85,6 +85,10 @@ Req 21) A "Back" button shall be present on the compose page for the user to nav
 Req 22) A "Help" button shall be present on the compose page which shall navigate the user to 
 	help page when clicked.  
 
+[](url)
+![usecase](https://user-images.githubusercontent.com/61528769/99162950-e8c64a00-26d9-11eb-8a90-e3371f37edcc.PNG)
+
+
 ### User's Inbox _(Bivash)_
 23. When users enter valid email and password in [6], they are directed to the inbox page.
 24. All the emails received by a user will be displayed as a list on the inbox page.
