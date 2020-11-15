@@ -86,7 +86,6 @@ Req 22) A "Help" button shall be present on the compose page which shall navigat
 	help page when clicked.  
 
 ### User's Inbox _(Bivash)_
-
 23. When users enter valid email and password in [6], they are directed to the inbox page.
 24. All the emails received by a user will be displayed as a list on the inbox page.
 25. Each page will display a list of 20 emails.
@@ -101,7 +100,7 @@ Req 22) A "Help" button shall be present on the compose page which shall navigat
 30. Users shall log out of the email system by clicking on the logout button located at the top of the page.
 31. When clicking on the home button, users stay on the same page.
 32. There is a dropdown input in [13.1] which contains the preloaded email address of the person who has been emailed before.
-
+![UseCase_Bivash](https://user-images.githubusercontent.com/36802916/99161425-9d577000-26c8-11eb-8a21-4c7142343f13.png)
 
 ### Viewing Email _(Tiffany)_
 33. A user shall navigate to an email by clicking on one while in their inbox.
