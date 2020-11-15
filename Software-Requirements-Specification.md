@@ -146,4 +146,4 @@ Req 22) A "Help" button shall be present on the compose page which shall navigat
 48. If there is no email the send item will display "you have no emails in your mailbox!".
 49. Search bar is there where user can find pervious sent email by just searching the other user email.
 50. Logging out is the option for all user to close the email system window.
-![](https://github.com/nbhardwaj2208/diagram/issues/url)
+![](https://github.com/nbhardwaj2208/diagram/issues/2#issue-743266094)
