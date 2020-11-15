@@ -129,7 +129,7 @@ Req 22) A "Help" button shall be present on the compose page which shall navigat
 ### Send Items... _(Nikhil)_
 43. A user can direct themselves to send Items by just clicking on the button of sent items in Inbox.
 44. A user can see the details about:
-     44.1 To whom the user send the email.
+     44.1  To whom the user send the email.
      44.2 what the subject of the email.
      44.3 what the body/message of the email.
 45. A user have an option to keep it or delete it as per his/her requirements.
