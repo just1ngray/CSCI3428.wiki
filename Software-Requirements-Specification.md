@@ -52,7 +52,7 @@ This document should contain a list of software requirements.
 18. A "Back" button shall be present on the Compose page on 12.  
 **. The Back button in 18 shall navigate the user to the previous page when clicked.  
 19. A "Help" button shall be present on the Compose page on 12.  
-***. The Help button in 19 shall navigate the user to the help page when clicked.
+***. The Help button in 19 shall navigate the user to the help page when clicked.  
 20. A message is displayed above the send button in 14, prompting the user to check the unchecked checkbox.  
 21. In case, at least one checkbox is unchecked, the message in 20 shall prompt the user to check the first unchecked checkbox in 17 on the compose page in 12.  
 22. Once a checkbox in 17 is checked, the checkbox should disappear.  
