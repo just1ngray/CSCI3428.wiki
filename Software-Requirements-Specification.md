@@ -40,7 +40,8 @@ This document should contain a list of software requirements.
         13.4.1 "Greeting" field shall be present and used to enter a greeting to email receiver/s.  
 	13.4.2 "Message" field shall be present and used by the user to write the message of the email.  
 	13.4.3 "Closing" field shall be present and used to write the closing salutation of the email.  
-14. The Send button present on the Compose page in 12 should be unclickable if any checkboxes in 17 are unchecked.  
+*. A Send button shall be present on the Compose page in 12.
+14. The Send button in * shall be unclickable if any checkboxes in 17 are unchecked.  
 15. Only if all the checkboxes in 17 associated with all the fields are checked, the user is able to send the email.  
 16. Once 15 is fulfilled, the Send button actually sends the email to the email IDs in the To field in 13.1 and the CC field in 13.2, when clicked.  
 17. After the user has finished composing the email, the user shall be able to check all the fields are filled in correctly, using checkboxes.  
@@ -48,14 +49,17 @@ This document should contain a list of software requirements.
     17.2. A checkbox to be checked by the user, shall be present for the CC field in 13.2.  
     17.3. A checkbox to be checked by the user, shall be present for the Subject field in 13.3.  
     17.4. A checkbox to be checked by the user, shall be present for the Body field in 13.4.  
-18. A "Back" button shall be present on the compose page for the user to navigate to the previous page.  
-19. A "Help" button shall be present on the compose page which shall navigate the user to the help page when clicked.  
+18. A "Back" button shall be present on the Compose page on 12.  
+**. The Back button in 18 shall navigate the user to the previous page when clicked.  
+19. A "Help" button shall be present on the Compose page on 12.  
+***. The Help button in 19 shall navigate the user to the help page when clicked.
 20. A message is displayed above the send button in 14, prompting the user to check the unchecked checkbox.  
 21. In case, at least one checkbox is unchecked, the message in 20 shall prompt the user to check the first unchecked checkbox in 17 on the compose page in 12.  
 22. Once a checkbox in 17 is checked, the checkbox should disappear.  
 
-[](url)
-![usecase](https://user-images.githubusercontent.com/61528769/99162950-e8c64a00-26d9-11eb-8a90-e3371f37edcc.PNG)
+[
+![usecasefinal](https://user-images.githubusercontent.com/61528769/99481668-0b9e6b80-2931-11eb-8f17-dad74a0bb141.PNG)
+](url)
 
 
 ### User's Inbox _(Bivash)_
