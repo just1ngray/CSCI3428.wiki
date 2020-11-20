@@ -48,6 +48,10 @@ Request body:
 ```
 Response will either be 200 and the created contact object (including a filled `account` property if applicable), or 400 and an error message.
 
+### DELETE /api/account/contact/:email (A)
+Delete a contact to your contacts. Where `:email` in the request URL is the email of the account to be deleted.  
+Response will either be 200 and the deleted contact object (including a filled `account` property if applicable), or 400 and an error message.
+
 ### GET /api/account/securityquestions/:email
 Where :email is the email of the account you are attempting to get the questions.
 Response will be 400 if error, but otherwise it'll be an array of security questions. These are case and spacing insensitive! 
