@@ -35,7 +35,7 @@ The `request header` should contain a key-value pair: `x-auth-token: JWT` where 
 When successful, and array of contacts is returned. Each contact has:  
 1. Name (String)
 2. Email (String)
-3. Account _id (Mongo ID)
+3. Account _id (Mongo ID or undefined if no account exists with that email)
 
 ### GET /api/account/securityquestions/:email
 Where :email is the email of the account you are attempting to get the questions.
