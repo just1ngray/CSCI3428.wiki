@@ -31,6 +31,12 @@ The `request header` should contain a key-value pair: `x-auth-token: JWT` where 
 | 404 | Authorized, but not found. | The JWT is valid, but references an account _id that does not exist |
 
 # /api/account
+### GET /api/account/contacts (A)
+When successful, and array of contacts is returned. Each contact has:  
+1. Name (String)
+2. Email (String)
+3. Account _id (Mongo ID)
+
 ### GET /api/account/securityquestions/:email
 Where :email is the email of the account you are attempting to get the questions.
 Response will be 400 if error, but otherwise it'll be an array of security questions. These are case and spacing insensitive! 
