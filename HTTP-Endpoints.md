@@ -37,10 +37,20 @@ When successful, and array of contacts is returned. Each contact has:
 2. Email (String)
 3. Account _id (Mongo ID or undefined if no account exists with that email)
 
+### POST /api/account/contact (A)
+Add a contact to your contacts.  
+Request body:
+```
+{
+  name: String,
+  email: String
+}
+```
+Response will either be 200 and the created contact object (including a filled `account` property if applicable), or 400 and an error message.
+
 ### GET /api/account/securityquestions/:email
 Where :email is the email of the account you are attempting to get the questions.
 Response will be 400 if error, but otherwise it'll be an array of security questions. These are case and spacing insensitive! 
-
 
 ### POST /api/account/login
 Login and receive a JSONWebToken.  
