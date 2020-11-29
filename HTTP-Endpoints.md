@@ -191,3 +191,24 @@ Delete an email from an account's 'inbox' | 'sent' (box). Where `box` is either 
 | 400 | Email id parameter is invalid. | `email_id` parameter needs to be a valid Mongo ObjectID |
 | 400 | X | Error X |
 | 404 | Email doesn't exist in your mailbox. | The supplied email and box combination does not match an email in your account |
+
+### PUT /api/email/flag (A)
+Modifies the flags of a given email document (for the account sending the request only).  
+Request body:
+```
+{
+  email_id: String,  // the unique MongoID of the email
+  modifications: {
+    add: [String],   // the flags to add [] if none
+    remove: [String] // the flags to remove [] if none
+  }
+}
+```
+Note that the remove operation is completed before the add operation. Including `"important"` in the `modifications.add` and `modifications.remove` property will result in `"important"` being saved as a flag. Also note that the `flags` array contains unique entries. All entries are case sensitive.
+| Status | Message | Description |
+| ------ | ------- | ----------- |
+| 200 | Ok. | The new flags |
+| 400 | Invalid email_id in body | Email_id must be a string |
+| 400 | Invalid flag modifications | Modifications must be of the specification shown above |
+| 400 | Error X | Some error X |
+| 404 | Email not found | The provided Email_id is not found in the account's inbox or sent mail |
