@@ -92,6 +92,13 @@ Request body:
 | 404 | Account not found. | No account is found by that _id |
 
 # /api/specialist
+### GET /api/specialist/students (A)
+Get your managed student accounts.
+| Status | Message | Description |
+| ------ | ------- | ----------- |
+| 200 | Ok. | The student accounts (array) with populated account attributes |
+| 400 | X | Some error X |
+
 ### POST /api/specialist/sign-up
 Sign up a new specialist environment.  
 Request body:
