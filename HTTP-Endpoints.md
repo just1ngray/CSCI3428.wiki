@@ -122,7 +122,7 @@ Request body:
 ```
 | Status | Message | Description |
 | ------ | ------- | ----------- |
-| 200 | Ok. | Student _id and account _id sent in response |
+| 200 | Ok. | Student object with a populated account (-password) in response |
 | 400 | X | Some error X when attempting to delete the student and their account |
 | 403 | You must be a specialist. | Only specialists can delete students |
 
