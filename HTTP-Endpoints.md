@@ -54,7 +54,13 @@ Response will either be 200 and the deleted contact object (including a filled `
 
 ### GET /api/account/securityquestions/:email
 Where :email is the email of the account you are attempting to get the questions.
-Response will be 400 if error, but otherwise it'll be an array of security questions. These are case and spacing insensitive! 
+Response will be 400 if error. Otherwise, expect the response body to have case & spacing sensitive security questions and the account _id.
+```
+{
+  questions: [{ question: String, answer: String }],
+  account_id: String
+}
+```
 
 ### POST /api/account/login
 Login and receive a JSONWebToken.  
