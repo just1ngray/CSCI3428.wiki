@@ -7,7 +7,6 @@ Application for Autism NS. Each group member has listed at least ten unique requ
 
 ***
 ### Dictionary _("All possibly misunderstood words and phrases are to be defined in exactly one place. So you will need a DICTIONARY in your software requirements specification." From SRS1 slides)_
->For example: Pitch – The angle of the aircraft along its length in the vertical plane.
 
 ***
 
@@ -113,7 +112,7 @@ send your email to, short for ”Carbon Copy” which is used in the physical wo
         43.4.1 "Greeting" field shall be present and used to enter a greeting to email receiver/s.  
 	43.4.2 "Message" field shall be present and used by the user to write the message of the email.  
 	43.4.3 "Closing" field shall be present and used to write the closing salutation of the email.  
-44. A Send button shall be present on the Compose page in [42].
+44. A Send button shall be present on the Compose page in [42].<br>
 44.1 The Send button in * shall be unclickable if any checkboxes in 17 are unchecked.  
 45. Only if all the checkboxes in [47] associated with all the fields are checked, the user is able to send the email.  
 46. Once [45] is fulfilled, the Send button actually sends the email to the email IDs in the To field in [43.1] and the CC field in [43.2], when clicked.  
@@ -130,7 +129,6 @@ send your email to, short for ”Carbon Copy” which is used in the physical wo
 51. In case, at least one checkbox is unchecked, the message in [50] shall prompt the user to check the first unchecked checkbox in [47] on the compose page in [42].  
 52. Once a checkbox in [47] is checked, the checkbox should disappear. 
 ![usecasefinal](https://user-images.githubusercontent.com/61528769/99481668-0b9e6b80-2931-11eb-8f17-dad74a0bb141.PNG)
-](url)
 
 ### Send Items... _(Nikhil Bhardwaj)_
 53. A user can direct themselves to send Items by just clicking on the button of sent items in Inbox.
