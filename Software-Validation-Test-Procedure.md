@@ -30,8 +30,8 @@ Now the website is available through the `http://localhost:3000` path in your br
 `P = { AddressBook, Compose, Dashboard, Inbox, Reply, SentItems, ViewEmail }`
 | Step # | Method | Expected Result | Actual Result | PASS/FAIL | Comments |
 |--------|--------|-----------------|---------------|-----------|----------|
-| 1 | Go to the next page in `/P` | The page should redirect to the login page |  |  |  |
-| 2... | Repeat step 1 for every page in `/P` | The page should redirect to the login page |  |  |  |
+| 1 | Go to the next page `p` in `P` by setting your path to `/p` | The page should redirect to the login page |  |  |  |
+| 2... | Repeat step 1 for every page in `P` | The page should redirect to the login page |  |  |  |
 
 ### Test #2 _(Justin)_
 **Purpose:** To test [REQ 5]  
