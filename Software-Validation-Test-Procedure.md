@@ -6,7 +6,9 @@ You should copy/paste this table for your tests
 ***
 
 # Offline Setup
-Any test setup marked with (Offline) requires the user to first setup their development environment using the following sequence of terminal commands:
+Any test setup marked with (Offline) requires the user to first setup their development environment.
+1. Download, install, and run MongoDB (if you don't already have it) using any method available through the internet
+2. Enter the following sequence of terminal commands:
 ```
 > git clone https://github.com/just1ngray/CSCI3428.git
 > cd CSCI3428
@@ -17,6 +19,7 @@ Any test setup marked with (Offline) requires the user to first setup their deve
 > npm install
 > npm run dev
 ```
+Now the website is available through the `http://localhost:3000` path in your browser.
 
 ***
 
@@ -27,5 +30,17 @@ Any test setup marked with (Offline) requires the user to first setup their deve
 `P = { AddressBook, Compose, Dashboard, Inbox, Reply, SentItems, ViewEmail }`
 | Step # | Method | Expected Result | Actual Result | PASS/FAIL | Comments |
 |--------|--------|-----------------|---------------|-----------|----------|
-| 1 | Go to the next page in `P` | The page should redirect to the login page |  |  |  |
-| 2... | Repeat step 1 for every page in `P` | The page should redirect to the login page |  |  |  |
+| 1 | Go to the next page in `/P` | The page should redirect to the login page |  |  |  |
+| 2... | Repeat step 1 for every page in `/P` | The page should redirect to the login page |  |  |  |
+
+### Test #2 _(Justin)_
+**Purpose:** To test [REQ 5]  
+**Tools:** Node & npm, internet connection for downloading files and libraries, modern web browser like Chrome.  
+**Setup (Offline):** Clear LocalStorage of the website by typing `localStorage.clear(); window.location.href = "/ForgotPassword";` into the console.   
+| Step # | Method | Expected Result | Actual Result | PASS/FAIL | Comments |
+|--------|--------|-----------------|---------------|-----------|----------|
+| 1 | Enter `student@autismns.ca` into the account email input | The page should update with the appropriate security question(s). Note that the default student account is pre-made to only require one security question, whereas other accounts may require at least 2. |  |  |  |
+| 2 | Enter `abc` as Question 1's answer | Answer box should match your input |  |  |  |
+| 3 | Enter `newpassword` as your new password and press `Reset Password` | The page should send an alert saying your password has been changed, and you will be redirected to the `/Inbox` page. |  |  |  |
+| 4 | Click the `Logout` button | The tab should redirect to the `/` page |  |  |  |
+| 5 | Enter your new email/password combination and click `Sign In`. Email: `student@autismns.ca`, password: `newpassword` | You will be signed in and redirected to the `/Inbox` page |  |  |  |
