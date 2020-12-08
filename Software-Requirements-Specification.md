@@ -12,6 +12,7 @@ Application for Autism NS. Each group member has listed at least ten unique requ
 
 ***
 |* User:| Anyone using the system, both student and specialist.|
+---
 |* Specialist:|Autism NS employee who helps one or more students with autism.|
 |* Specialist Control Panel:| The page where a specialist can create and delete student accounts under their management.|
 |* Student:| A person diagnosed with autism and seeking the assistance of Autism NS.|
