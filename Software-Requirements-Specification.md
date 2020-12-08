@@ -11,17 +11,17 @@ Application for Autism NS. Each group member has listed at least ten unique requ
 ***
 
 ***
-| * User: | Anyone using the system, both student and specialist |
-| * Specialist: | Autism NS employee who helps one or more students with autism. |
-| * Specialist Control Panel: | The page where a specialist can create and delete student accounts under their management. |
-| * Student: | A person diagnosed with autism and seeking the assistance of Autism NS. |
-| * Page: |  A separate part of the web application that is displayed in the web browse. |
-| * Field: | A text box that displays related text, and can be used to obtain keyboard input from the user. |
-| *EmailID: | The email address of an account in our training application. |
-| *Checkbox: | A GUI widget that permits the user to make a binary choice, i.e., a choice between one of two possible mutually exclusive options. For example, the user may have to answer ’yes’ or ’no’ on a simple yes/no question. Check-boxes are shown as blank when unchecked, and are filled when checked. |
-| Button: | A box shaped object that does something when you click it. |
+| * User: | Anyone using the system, both student and specialist.
+| * Specialist: | Autism NS employee who helps one or more students with autism. 
+| * Specialist Control Panel: | The page where a specialist can create and delete student accounts under their management. 
+| * Student: | A person diagnosed with autism and seeking the assistance of Autism NS. 
+| * Page: |  A separate part of the web application that is displayed in the web browse. 
+| * Field: | A text box that displays related text, and can be used to obtain keyboard input from the user. 
+| *EmailID: | The email address of an account in our training application. 
+| *Checkbox: | A GUI widget that permits the user to make a binary choice, i.e., a choice between one of two possible mutually exclusive options. For example, the user may have to answer ’yes’ or ’no’ on a simple yes/no question. Check-boxes are shown as blank when unchecked, and are filled when checked. 
+| Button: | A box shaped object that does something when you click it. 
 | CC: | Email terminology used to represent a second email address to
-send your email to, short for ”Carbon Copy” which is used in the physical world. |
+send your email to, short for ”Carbon Copy” which is used in the physical world. 
 
 ### Document Organization
 >This document is organized to follow a typical sequence of actions of a user in the Email Training Application. Each group member has written at least ten requirements for their section and a use-case diagram to illustrate these a subset of these requirements. First, the application requires the user to create and login to their account. From here, any order of operation is acceptable, but it’s most probable that sections will be visited in increasing order.
