@@ -1,15 +1,31 @@
+# Temporary Section
+You should copy/paste this table for your tests
+| Step # | Method | Expected Result | Actual Result | PASS/FAIL | Comments |
+|--------|--------|-----------------|---------------|-----------|----------|
+| 1 | Method | Expected Result |  |  |  |
+***
+
+# Offline Setup
+Any test setup marked with (Offline) requires the user to first setup their development environment using the following sequence of terminal commands:
 ```
-- The SVTP tests requirements from the SRS
-- Each SVTP test consists of:
-    1. Test #
-    2. Purpose & relevent SRS ID
-    3. Tools required to run the test (internet, chrome browser, some website...)
-    4. Setup (the state of the system at the time of testing)
-    5. Table for the tester to fill in later on
-        - Step #
-        - Method
-        - Expected Result
-        - Actual Result (blank... "identical" if exactly expected)
-        - Pass/Fail (blank)
-        - Comments (blank)
+> git clone https://github.com/just1ngray/CSCI3428.git
+> cd CSCI3428
+> npm install
+> node index
+# And in another (concurrent) terminal window:
+> cd client
+> npm install
+> npm run dev
 ```
+
+***
+
+### Test #1 _(Justin)_
+**Purpose:** To test [REQ 7]  
+**Tools:** Node & npm, internet connection for downloading files and libraries, modern web browser like Chrome.  
+**Setup (Offline):** Clear LocalStorage of the website by typing `localStorage.clear();` into the console.  
+`P = { AddressBook, Compose, Dashboard, Inbox, Reply, SentItems, ViewEmail }`
+| Step # | Method | Expected Result | Actual Result | PASS/FAIL | Comments |
+|--------|--------|-----------------|---------------|-----------|----------|
+| 1 | Go to the next page in `P` | The page should redirect to the login page |  |  |  |
+| 2... | Repeat step 1 for every page in `P` | The page should redirect to the login page |  |  |  |
