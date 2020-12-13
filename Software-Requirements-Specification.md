@@ -54,7 +54,7 @@ Application for Autism NS. Each group member has listed at least ten unique requ
     17.2 User shall navigate to the Help page to find helpful resources regarding our application by clicking on the Help button at the bottom of the page.  
 18. Users shall log out of the email system by clicking on the logout button located at the top of the page.
 19. When clicking on the home button, users stay on the same page.
-20. There is a dropdown input in [13.1] which contains the preloaded email address of the person who has been emailed before.
+20. There is a dropdown input in [43.1] which contains the preloaded email address of the person who has been emailed before.
 
 ![UseCaseDiagram-UsersInbox-Bivash](https://user-images.githubusercontent.com/36802916/99161697-3be4d080-26cb-11eb-9f6d-2bade4bb2417.png)
 
