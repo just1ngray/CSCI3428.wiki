@@ -100,7 +100,7 @@ Now the website is available through the `http://localhost:3000` path in your br
 
 ### Test #9 _(Jay)_
 **Purpose:** To test [REQ 50] <br>
-**Tools:**  Node & npm, internet connection for downloading files and libraries, a modern web browser like Chrome. <br>
+**Tools:**  Node & npm, internet connection for downloading files and libraries, Chrome. <br>
 **Setup:** The Compose page is loaded and nothing else. <br>
 
 | Step # | Method | Expected Result | Actual Result | PASS/FAIL | Comments |
@@ -110,7 +110,7 @@ Now the website is available through the `http://localhost:3000` path in your br
 
 ### Test #10 _(Jay)_
 **Purpose:** To test [REQ 52] <br>
-**Tools:**  Node & npm, internet connection for downloading files and libraries, a modern web browser like Chrome. <br>
+**Tools:**  Node & npm, internet connection for downloading files and libraries, Chrome. <br>
 **Setup:** The Compose page is loaded and nothing else. <br>
 
 | Step # | Method | Expected Result | Actual Result | PASS/FAIL | Comments |
