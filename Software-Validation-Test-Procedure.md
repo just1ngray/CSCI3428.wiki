@@ -46,7 +46,7 @@ Now the website is available through the `http://localhost:3000` path in your br
 | 5 | Enter your new email/password combination and click `Sign In`. Email: `student@autismns.ca`, password: `newpassword` | You will be signed in and redirected to the `/Inbox` page |  |  |  |
 
 ### Test #3 _(Bivash)_
-**Purpose:** To test [REQ 14]  
+**Purpose:** To test [REQ 13]  
 **Tools:** Node & npm, internet connection for downloading files and libraries, terminal, Chrome browser.  
 **Setup (Offline):**   
 | Step # | Method | Expected Result | Actual Result | PASS/FAIL | Comments |
