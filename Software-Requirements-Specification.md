@@ -101,6 +101,7 @@ Application for Autism NS. Each group member has listed at least ten unique requ
 39.	A ”Back” button shall be present.<br>
 39.1	The ”Back” button will redirect the user to the email they were previously viewing, and attempted reply.
 40.	A ”Help” button shall be present and will act exactly as [51]
+![NicholasDiagram](https://user-images.githubusercontent.com/71397219/102003136-d7249200-3cd9-11eb-8649-e5cccbbe8070.JPG)
 
 ### Composing an Email _(Jay Patel)_
 41. A user shall navigate to the Compose page by clicking the "Compose" button present on the Sent Items and Inbox page.
