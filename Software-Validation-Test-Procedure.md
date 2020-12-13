@@ -73,9 +73,9 @@ Now the website is available through the `http://localhost:3000` path in your br
 
 
 ### Test #6 _(Tiffany)_
-**Purpose:** To test [REQ 29]
-**Tools:**Node & npm, internet connection for downloading files and libraries, terminal, Chrome browser.
-**Setup:** (Offline):**
+**Purpose:** To test [REQ 29]<br>
+**Tools:**Node & npm, internet connection for downloading files and libraries, terminal, Chrome browser.<br>
+**Setup:** (Offline):**<br>
 | Step # | Method | Expected Result | Actual Result | PASS/FAIL | Comments |
 |--------|--------|-----------------|---------------|-----------|----------|
 | 1 | Method | Expected Result |  |  |  |
