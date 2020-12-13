@@ -62,3 +62,20 @@ Now the website is available through the `http://localhost:3000` path in your br
 |--------|--------|-----------------|---------------|-----------|----------|
 | 1 | Coming Soon | Coming Soon | Coming Soon | Coming Soon | Coming Soon  |
 | 2 | Coming Soon | Coming Soon | Coming Soon | Coming Soon | Coming Soon  |
+
+### Test #5 _(Tiffany)_
+**Purpose:** To test [REQ 23]
+**Tools:**Node & npm, internet connection for downloading files and libraries, terminal, Chrome browser.
+**Setup:** (Offline):**
+| Step # | Method | Expected Result | Actual Result | PASS/FAIL | Comments |
+|--------|--------|-----------------|---------------|-----------|----------|
+| 1 | Method | Expected Result |  |  |  |
+
+
+### Test #6 _(Tiffany)_
+**Purpose:** To test [REQ 29]
+**Tools:**Node & npm, internet connection for downloading files and libraries, terminal, Chrome browser.
+**Setup:** (Offline):**
+| Step # | Method | Expected Result | Actual Result | PASS/FAIL | Comments |
+|--------|--------|-----------------|---------------|-----------|----------|
+| 1 | Method | Expected Result |  |  |  |
