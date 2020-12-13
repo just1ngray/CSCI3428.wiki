@@ -97,3 +97,22 @@ Now the website is available through the `http://localhost:3000` path in your br
 |--------|--------|-----------------|---------------|-----------|----------|
 | 1 | Coming Soon | Coming Soon | Coming Soon | Coming Soon | Coming Soon  |
 | 2 | Coming Soon | Coming Soon | Coming Soon | Coming Soon | Coming Soon  |
+
+### Test #9 _(Jay)_
+**Purpose:** To test [REQ 50]
+**Tools:**  Node & npm, internet connection for downloading files and libraries, a modern web browser like Chrome.
+**Setup:** The Compose page is loaded and nothing else.
+
+| Step # | Method | Expected Result | Actual Result | PASS/FAIL | Comments |
+|--------|--------|-----------------|---------------|-----------|----------|
+| 1 | Check some checkboxes but not all of them. | Checked checkboxes should disappear. |  |  |  |
+| 2 | Scroll down to the send button. | A message should appear above the send button, suggesting the user to verify if all the checkboxes are checked. |  |  |  |
+
+### Test #10 _(Jay)_
+**Purpose:** To test [REQ 52]
+**Tools:**  Node & npm, internet connection for downloading files and libraries, a modern web browser like Chrome.
+**Setup:** The Compose page is loaded and nothing else.
+
+| Step # | Method | Expected Result | Actual Result | PASS/FAIL | Comments |
+|--------|--------|-----------------|---------------|-----------|----------|
+| 1 | Click on any of the checkboxes.| Once checked, a checkbox disappears. |  |  |  |
