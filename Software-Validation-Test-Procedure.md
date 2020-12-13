@@ -44,3 +44,21 @@ Now the website is available through the `http://localhost:3000` path in your br
 | 3 | Enter `newpassword` as your new password and press `Reset Password` | The page should send an alert saying your password has been changed, and you will be redirected to the `/Inbox` page. |  |  |  |
 | 4 | Click the `Logout` button | The tab should redirect to the `/` page |  |  |  |
 | 5 | Enter your new email/password combination and click `Sign In`. Email: `student@autismns.ca`, password: `newpassword` | You will be signed in and redirected to the `/Inbox` page |  |  |  |
+
+### Test #3 _(Bivash)_
+**Purpose:** To test [REQ 13]  
+**Tools:** Node & npm, internet connection for downloading files and libraries, terminal, Chrome browser.  
+**Setup (Offline):**   
+| Step # | Method | Expected Result | Actual Result | PASS/FAIL | Comments |
+|--------|--------|-----------------|---------------|-----------|----------|
+| 1 | Coming Soon | Coming Soon | Coming Soon | Coming Soon | Coming Soon  |
+| 2 | Coming Soon | Coming Soon | Coming Soon | Coming Soon | Coming Soon  |
+
+### Test #4 _(Bivash)_
+**Purpose:** To test [REQ 15]  
+**Tools:** Node & npm, internet connection for downloading files and libraries, terminal, Chrome browser.  
+**Setup (Offline):**
+| Step # | Method | Expected Result | Actual Result | PASS/FAIL | Comments |
+|--------|--------|-----------------|---------------|-----------|----------|
+| 1 | Coming Soon | Coming Soon | Coming Soon | Coming Soon | Coming Soon  |
+| 2 | Coming Soon | Coming Soon | Coming Soon | Coming Soon | Coming Soon  |
