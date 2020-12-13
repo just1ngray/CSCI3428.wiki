@@ -99,9 +99,9 @@ Now the website is available through the `http://localhost:3000` path in your br
 | 2 | Coming Soon | Coming Soon | Coming Soon | Coming Soon | Coming Soon  |
 
 ### Test #9 _(Jay)_
-**Purpose:** To test [REQ 50]
-**Tools:**  Node & npm, internet connection for downloading files and libraries, a modern web browser like Chrome.
-**Setup:** The Compose page is loaded and nothing else.
+**Purpose:** To test [REQ 50] <br>
+**Tools:**  Node & npm, internet connection for downloading files and libraries, a modern web browser like Chrome. <br>
+**Setup:** The Compose page is loaded and nothing else. <br>
 
 | Step # | Method | Expected Result | Actual Result | PASS/FAIL | Comments |
 |--------|--------|-----------------|---------------|-----------|----------|
@@ -109,9 +109,9 @@ Now the website is available through the `http://localhost:3000` path in your br
 | 2 | Scroll down to the send button. | A message should appear above the send button, suggesting the user to verify if all the checkboxes are checked. |  |  |  |
 
 ### Test #10 _(Jay)_
-**Purpose:** To test [REQ 52]
-**Tools:**  Node & npm, internet connection for downloading files and libraries, a modern web browser like Chrome.
-**Setup:** The Compose page is loaded and nothing else.
+**Purpose:** To test [REQ 52] <br>
+**Tools:**  Node & npm, internet connection for downloading files and libraries, a modern web browser like Chrome. <br>
+**Setup:** The Compose page is loaded and nothing else. <br>
 
 | Step # | Method | Expected Result | Actual Result | PASS/FAIL | Comments |
 |--------|--------|-----------------|---------------|-----------|----------|
