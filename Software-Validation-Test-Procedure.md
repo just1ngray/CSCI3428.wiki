@@ -64,21 +64,22 @@ Now the website is available through the `http://localhost:3000` path in your br
 | 2 | Coming Soon | Coming Soon | Coming Soon | Coming Soon | Coming Soon  |
 
 ### Test #5 _(Tiffany)_
-**Purpose:** To test [REQ 23]
-**Tools:**Node & npm, internet connection for downloading files and libraries, terminal, Chrome browser.
-**Setup:** (Offline):**
+**Purpose:** To test [REQ 23]<br>
+**Tools:** Node & npm, internet connection for downloading files and libraries, terminal, Chrome browser.<br>
+**Setup:** (Offline): Navigate to any email by clicking on it from the Inbox**<br>
 | Step # | Method | Expected Result | Actual Result | PASS/FAIL | Comments |
 |--------|--------|-----------------|---------------|-----------|----------|
-| 1 | Method | Expected Result |  |  |  |
+| 1 | Click on the Reply button | A form will appear with "To", "CC", "Greeting", "Body" and "Closing" text fields |  |  |  |
 
 
 ### Test #6 _(Tiffany)_
 **Purpose:** To test [REQ 29]<br>
-**Tools:**Node & npm, internet connection for downloading files and libraries, terminal, Chrome browser.<br>
-**Setup:** (Offline):**<br>
+**Tools:** Node & npm, internet connection for downloading files and libraries, terminal, Chrome browser.<br>
+**Setup:** (Offline): Navigate to any email by clicking on it from the Inbox**<br>
 | Step # | Method | Expected Result | Actual Result | PASS/FAIL | Comments |
 |--------|--------|-----------------|---------------|-----------|----------|
-| 1 | Method | Expected Result |  |  |  |
+| 1 | Click on the bottom-right corner of the body's textbox |  |  |  |  
+| 2 | Drag your mouse up or down to adjust the size of the textbox to as big or as little as you'd wish | | | |
 
 ### Test #7 _(Nikhil)_
 **Purpose:** To test [REQ 25]  
