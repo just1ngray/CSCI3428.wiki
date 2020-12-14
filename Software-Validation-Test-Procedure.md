@@ -85,21 +85,22 @@ Now the website is available through the `http://localhost:3000` path in your br
 ### Test #7 _(Nikhil)_
 **Purpose:** To test [REQ 25]  
 **Tools:** Node & npm, internet connection for downloading files and libraries, terminal, Chrome browser.  
-**Setup (Offline):**
+**Setup (Offline):** Just by clicking help button on compose window, navigate to **help** window.
 | Step # | Method | Expected Result | Actual Result | PASS/FAIL | Comments |
 |--------|--------|-----------------|---------------|-----------|----------|
-| 1 | Coming Soon | Coming Soon | Coming Soon | Coming Soon | Coming Soon  |
-| 2 | Coming Soon | Coming Soon | Coming Soon | Coming Soon | Coming Soon  |
+| 1 | User click `help` button for writing email help | New window will open for the help. | | |  |
+| 2 | General, Formal, Informal Emailing Question | Hover on following questions for the help message prompt. | | |  |
+| 3 | Click on `Back` button| The tab should redirect user to the `compose` page. |  |  |  |
 
 ### Test #8 _(Nikhil)_
-**Purpose:** To test [REQ 47]  
+**Purpose:** To test [REQ 44]  
 **Tools:** Node & npm, internet connection for downloading files and libraries, terminal, Chrome browser.  
-**Setup (Offline):**
+**Setup (Offline):** Requirement loaded on compose page.
 | Step # | Method | Expected Result | Actual Result | PASS/FAIL | Comments |
 |--------|--------|-----------------|---------------|-----------|----------|
-| 1 | Coming Soon | Coming Soon | Coming Soon | Coming Soon | Coming Soon  |
-| 2 | Coming Soon | Coming Soon | Coming Soon | Coming Soon | Coming Soon  |
-
+| 1 | `Send` Button on Compose page | faded `send` button on compose page, Indicates user missing composing pattern. |  |  |  |
+| 2 | `Check-Boxes` must be clicked for sending an email | All `/checkboxes` should be clicked/disappeared(`To`, `CC`, `Subject`, `Greetings`, `Message/body`, `Closing`) to activate `send` button.  |  |  |  |
+| 3 | `Send` button activated | User can allow to send an email. |  |  |  | 
 ### Test #9 _(Jay)_
 **Purpose:** To test [REQ 50] <br>
 **Tools:**  Node & npm, internet connection for downloading files and libraries, Chrome. <br>
