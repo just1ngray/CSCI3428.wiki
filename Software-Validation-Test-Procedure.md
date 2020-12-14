@@ -49,11 +49,12 @@ Now the website is available through the `http://localhost:3000` path in your br
 **Purpose:** To test [REQ 13]  
 **Tools:** Node & npm, internet connection for downloading files and libraries, Mac terminal, Chrome browser.  
 **Setup (Offline):**  Logged in to tester@autismns.ca and sent 25 emails to inboxtest@account.ca. After that, logged into inboxtest@account.ca and performed the tests in this account.
+`p = { AddressBook, Compose, Dashboard, Inbox, Sent Mail, Settings }`
 | Step # | Method | Expected Result | Actual Result | PASS/FAIL | Comments |
 |--------|--------|-----------------|---------------|-----------|----------|
-| 1 | Login | List of 20 emails should be displayed on page 1 of Inbox |  |  |   |
-| 2 | Click on inbox at navigation bar from any page p | 20 emails should be displayed on page 1|  |  |   |
-| 3 | Click on pagination 2 at the bottom of Inbox Page | 5 emails should be displayed on the page |  |  |   |
+| 1 | After Successful Login | List of 20 emails should be displayed on page 1 of Inbox | identical | PASS |   |
+| 2 | Click on inbox at navigation bar from any page {p} | 20 emails should be displayed on page 1| identical | PASS |   |
+| 3 | Click on pagination 2 at the bottom of Inbox Page | 5 emails should be displayed on the page | identical | PASS  |   |
 
 ### Test #4 _(Bivash)_
 **Purpose:** To test [REQ 16]  
@@ -61,11 +62,9 @@ Now the website is available through the `http://localhost:3000` path in your br
 **Setup (Offline):**  Logged in to tester@autismns.ca and sent 25 emails to inboxtest@account.ca. After that, logged into inboxtest@account.ca and performed the tests in this account.
 | Step # | Method | Expected Result | Actual Result | PASS/FAIL | Comments |
 |--------|--------|-----------------|---------------|-----------|----------|
-| 1 | Click on the delete button of the email with the subject "SVTP1" | Alert box should confirm if a user really want to delete the email |  |  |   |
-| 2 | Click on the OK button in the alert box | The email with the subject "SVTP1" should be deleted from the inbox |  |  |   |
-| 3 | Click on pagination 2 at the bottom of Inbox Page | 4 emails should be displayed on the page |  |  |   |
-| 4 | Favourite the email with subject "SVTP2" by clicking on the flag button | Flag button should change its colour to yellow |  |  |   |
-| 5 | Refresh the page | The favourite button should be yellow |  |  |   |
+| 1 | Click delete button of the email with the subject "SVTP1" | Alert box should confirm if a user really want to delete the email |  identical| PASS |   |
+| 2 | Click on the OK button in the alert box | The email with the subject "SVTP1" should be deleted from the inbox | identical | PASS |   |
+| 3 | Favourite the email with subject "SVTP2" by clicking on the flag button | Flag button should change its colour to yellow | identical | PASS |   |
 
 
 ### Test #5 _(Tiffany)_
