@@ -61,8 +61,12 @@ Now the website is available through the `http://localhost:3000` path in your br
 **Setup (Offline):**
 | Step # | Method | Expected Result | Actual Result | PASS/FAIL | Comments |
 |--------|--------|-----------------|---------------|-----------|----------|
-| 1 | Coming Soon | Coming Soon | Coming Soon | Coming Soon | Coming Soon  |
-| 2 | Coming Soon | Coming Soon | Coming Soon | Coming Soon | Coming Soon  |
+| 1 | Click on the delete button of the email with the subject "SVTP1" | Alert box should confirm if a user really want to delete the email | Coming Soon | Coming Soon | Coming Soon  |
+| 2 | Click on the OK button in the alert box | The email with the subject "SVTP1" should be deleted from the inbox | Coming Soon | Coming Soon | Coming Soon  |
+| 3 | Click on pagination 2 at the bottom of Inbox Page | 4 emails should be displayed on the page | Coming Soon | Coming Soon | Coming Soon  |
+| 4 | Favourite the email with subject "SVTP2" by clicking on the flag button | Flag button should change its colour to yellow | Coming Soon | Coming Soon | Coming Soon  |
+| 5 | Refresh the page | The favourite button should be yellow | Coming Soon | Coming Soon | Coming Soon  |
+
 
 ### Test #5 _(Tiffany)_
 **Purpose:** To test [REQ 23]<br>
