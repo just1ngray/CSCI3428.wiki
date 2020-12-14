@@ -48,11 +48,11 @@ Now the website is available through the `http://localhost:3000` path in your br
 ### Test #3 _(Bivash)_
 **Purpose:** To test [REQ 13]  
 **Tools:** Node & npm, internet connection for downloading files and libraries, Mac terminal, Chrome browser.  
-**Setup (Offline):**  25 emails has been sent from tester@autismns.ca to inboxtest@account.ca and tests are performed in the inboxtest@account.ca account.
+**Setup (Offline):**  25 emails has been sent from tester@autismns.ca to inboxtest@account.ca and tests are performed in the inboxtest@account.ca account.    
 `p = { AddressBook, Compose, Dashboard, Inbox, Sent Mail, Settings }`
 | Step # | Method | Expected Result | Actual Result | PASS/FAIL | Comments |
 |--------|--------|-----------------|---------------|-----------|----------|
-| 1 | After Successful Login | List of 20 emails should be displayed on page 1 of Inbox | identical | PASS |   |
+| 1 | Login successfully | List of 20 emails should be displayed on page 1 of Inbox | identical | PASS |   |
 | 2 | Click Inbox on the navigation bar from any page {p} | 20 emails should be displayed on the page (See Figure 1) | identical | PASS |   |
 | 3 | Click on pagination 2 at the bottom of Inbox Page | 5 emails should be displayed on the page (See Figure 2) | identical | PASS  |   |
 
