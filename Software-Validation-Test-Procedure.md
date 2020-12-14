@@ -51,8 +51,11 @@ Now the website is available through the `http://localhost:3000` path in your br
 **Setup (Offline):**   
 | Step # | Method | Expected Result | Actual Result | PASS/FAIL | Comments |
 |--------|--------|-----------------|---------------|-----------|----------|
-| 1 | Coming Soon | Coming Soon | Coming Soon | Coming Soon | Coming Soon  |
-| 2 | Coming Soon | Coming Soon | Coming Soon | Coming Soon | Coming Soon  |
+| 1 | Login | List of 20 emails should be displayed on page 1 of Inbox | Coming Soon | Coming Soon | Coming Soon  |
+| 2 | Click on inbox at navigation bar from any page p | 20 emails should be displayed on page 1| Coming Soon | Coming Soon | Coming Soon  |
+| 3 | Refresh on Page 1 of Inbox | 20 emails should be displayed on the page | Coming Soon | Coming Soon | Coming Soon  |
+| 4 | Click on pagination 2 at the bottom of Inbox Page | 5 emails should be displayed on the page | Coming Soon | Coming Soon | Coming Soon  |
+| 5 | Refresh on page 2 of Inbox | 5 emails should be displayed on the page | Coming Soon | Coming Soon | Coming Soon  |
 
 ### Test #4 _(Bivash)_
 **Purpose:** To test [REQ 16]  
