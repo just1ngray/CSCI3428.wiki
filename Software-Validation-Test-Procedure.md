@@ -104,6 +104,7 @@ Now the website is available through the `http://localhost:3000` path in your br
 | 1 | `Send` Button on Compose page | faded `send` button on compose page, Indicates user missing composing pattern. |  |  |  |
 | 2 | `Check-Boxes` must be clicked for sending an email | All `/checkboxes` should be clicked/disappeared(`To`, `CC`, `Subject`, `Greetings`, `Message/body`, `Closing`) to activate `send` button.  |  |  |  |
 | 3 | `Send` button activated | User can allow to send an email. |  |  |  | 
+
 ### Test #9 _(Jay)_
 **Purpose:** To test [REQ 50] <br>
 **Tools:**  Node & npm, internet connection for downloading files and libraries, Chrome. <br>
@@ -111,8 +112,8 @@ Now the website is available through the `http://localhost:3000` path in your br
 
 | Step # | Method | Expected Result | Actual Result | PASS/FAIL | Comments |
 |--------|--------|-----------------|---------------|-----------|----------|
-| 1 | Check some checkboxes but not all of them. | Checked checkboxes should disappear. |  |  |  |
-| 2 | Scroll down to the send button. | A message should appear above the send button, suggesting the user to verify if all the checkboxes are checked. |  |  |  |
+| 1 | Check some checkboxes but not all of them. | Checked checkboxes should disappear. | Identical | PASS |  |
+| 2 | Scroll down to the send button. | A message should appear above the send button, suggesting the user to verify if all the checkboxes are checked. | Identical | PASS  |  |
 
 ### Test #10 _(Jay)_
 **Purpose:** To test [REQ 51] <br>
@@ -121,8 +122,8 @@ Now the website is available through the `http://localhost:3000` path in your br
 
 | Step # | Method | Expected Result | Actual Result | PASS/FAIL | Comments |
 |--------|--------|-----------------|---------------|-----------|----------|
-| 1 | Check some checkboxes but not all of them. | Once checked, a checkbox disappears. |  |  |  |
-| 2 | Scroll down to the send button. | A message is displayed above the Send button, prompting the user to check the first unchecked checkbox, starting from the top of the Compose page. |  |  |
+| 1 | Check some checkboxes but not all of them. | Once checked, a checkbox disappears. | Identical | PASS  |  |
+| 2 | Scroll down to the send button. | A message is displayed above the Send button, prompting the user to check the first unchecked checkbox, starting from the top of the Compose page. | Identical  | PASS |  |
 
 ### Test #11 _(Jay)_
 **Purpose:** To test [REQ 52] <br>
@@ -131,4 +132,4 @@ Now the website is available through the `http://localhost:3000` path in your br
 
 | Step # | Method | Expected Result | Actual Result | PASS/FAIL | Comments |
 |--------|--------|-----------------|---------------|-----------|----------|
-| 1 | Click on any of the checkboxes.| Once checked, a checkbox disappears. |  |  |  |
+| 1 | Click on any of the checkboxes.| Once checked, a checkbox disappears. |  Identical | PASS |  |
