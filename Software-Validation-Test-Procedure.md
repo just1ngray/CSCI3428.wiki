@@ -53,8 +53,8 @@ Now the website is available through the `http://localhost:3000` path in your br
 | Step # | Method | Expected Result | Actual Result | PASS/FAIL | Comments |
 |--------|--------|-----------------|---------------|-----------|----------|
 | 1 | After Successful Login | List of 20 emails should be displayed on page 1 of Inbox | identical | PASS |   |
-| 2 | Click on inbox at navigation bar from any page {p} | 20 emails should be displayed on page 1| identical | PASS |   |
-| 3 | Click on pagination 2 at the bottom of Inbox Page | 5 emails should be displayed on the page | identical | PASS  |   |
+| 2 | Click Inbox on the navigation bar from any page {p} | 20 emails should be displayed on the page (See Figure 1) | identical | PASS |   |
+| 3 | Click on pagination 2 at the bottom of Inbox Page | 5 emails should be displayed on the page (See Figure 2) | identical | PASS  |   |
 
 ### Test #4 _(Bivash)_
 **Purpose:** To test [REQ 16]  
@@ -63,8 +63,8 @@ Now the website is available through the `http://localhost:3000` path in your br
 | Step # | Method | Expected Result | Actual Result | PASS/FAIL | Comments |
 |--------|--------|-----------------|---------------|-----------|----------|
 | 1 | Click delete button of the email with the subject "SVTP1" | Alert box should confirm if a user really want to delete the email |  identical| PASS |   |
-| 2 | Click on the OK button in the alert box | The email with the subject "SVTP1" should be deleted from the inbox | identical | PASS |   |
-| 3 | Favourite the email with subject "SVTP2" by clicking on the flag button | Flag button should change its colour to yellow | identical | PASS |   |
+| 2 | Click on the OK button in the alert box | The email with the subject "SVTP1" should be deleted from the inbox (See Figure 3) | identical | PASS |   |
+| 3 | Favourite the email with subject "SVTP2" by clicking on the flag button | Flag button should change its colour to yellow (See Figure 3) | identical | PASS |   |
 
 
 ### Test #5 _(Tiffany)_
