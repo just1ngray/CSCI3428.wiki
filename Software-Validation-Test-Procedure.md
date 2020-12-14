@@ -47,8 +47,8 @@ Now the website is available through the `http://localhost:3000` path in your br
 
 ### Test #3 _(Bivash)_
 **Purpose:** To test [REQ 13]  
-**Tools:** Node & npm, internet connection for downloading files and libraries, terminal, Chrome browser.  
-**Setup (Offline):**   
+**Tools:** Node & npm, internet connection for downloading files and libraries, Mac terminal, Chrome browser.  
+**Setup (Offline):**  Logged in to tester@autismns.ca and sent 25 emails to inboxtest@account.ca. After that, logged into inboxtest@account.ca and performed the tests in this account.
 | Step # | Method | Expected Result | Actual Result | PASS/FAIL | Comments |
 |--------|--------|-----------------|---------------|-----------|----------|
 | 1 | Login | List of 20 emails should be displayed on page 1 of Inbox |  |  |   |
@@ -57,8 +57,8 @@ Now the website is available through the `http://localhost:3000` path in your br
 
 ### Test #4 _(Bivash)_
 **Purpose:** To test [REQ 16]  
-**Tools:** Node & npm, internet connection for downloading files and libraries, terminal, Chrome browser.  
-**Setup (Offline):**
+**Tools:** Node & npm, internet connection for downloading files and libraries, Mac terminal, Chrome browser.  
+**Setup (Offline):**  Logged in to tester@autismns.ca and sent 25 emails to inboxtest@account.ca. After that, logged into inboxtest@account.ca and performed the tests in this account.
 | Step # | Method | Expected Result | Actual Result | PASS/FAIL | Comments |
 |--------|--------|-----------------|---------------|-----------|----------|
 | 1 | Click on the delete button of the email with the subject "SVTP1" | Alert box should confirm if a user really want to delete the email |  |  |   |
