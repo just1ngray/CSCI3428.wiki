@@ -62,9 +62,9 @@ Now the website is available through the `http://localhost:3000` path in your br
 **Setup (Offline):**  25 emails has been sent from tester@autismns.ca to inboxtest@account.ca and tests are performed in the inboxtest@account.ca account.
 | Step # | Method | Expected Result | Actual Result | PASS/FAIL | Comments |
 |--------|--------|-----------------|---------------|-----------|----------|
-| 1 | Click delete button of the email with the subject "SVTP1" | Alert box should confirm if a user really want to delete the email |  identical| PASS |   |
-| 2 | Click on the OK button in the alert box | The email with the subject "SVTP1" should be deleted from the inbox (See Figure 3) | identical | PASS |   |
-| 3 | Favourite the email with subject "SVTP2" by clicking on the flag button | Flag button should change its colour to yellow (See Figure 3) | identical | PASS |   |
+| 1 | Click delete button on the email with Subject "SVTP1" | Alert box should confirm if a user really want to delete the email |  identical| PASS |   |
+| 2 | Click OK button on the alert box | An email with the subject "SVTP1" should be deleted from the inbox (See Figure 3) | identical | PASS |   |
+| 3 | Favourite the email that has Subject "SVTP2" by clicking on the flag button | Flag button should change its colour to yellow (See Figure 3) | identical | PASS |   |
 
 
 ### Test #5 _(Tiffany)_
