@@ -116,7 +116,7 @@ Now the website is available through the `http://localhost:3000` path in your br
 | Step # | Method | Expected Result | Actual Result | PASS/FAIL | Comments |
 |--------|--------|-----------------|---------------|-----------|----------|
 | 1 | Check some checkboxes but not all of them. | Once checked, a checkbox disappears. |  |  |  |
-| 2 | Scroll down to the send button. | A message should appear above the send button, suggesting the user to verify if all the checkboxes are checked prompting the user to check the first unchecked checkbox, starting from the top of the Compose page. |  |  |
+| 2 | Scroll down to the send button. | A message should appear above the send button, suggesting the user to verify if all the checkboxes are checked. Prompting the user to check the first unchecked checkbox, starting from the top of the Compose page. |  |  |
 
 ### Test #11 _(Jay)_
 **Purpose:** To test [REQ 52] <br>
