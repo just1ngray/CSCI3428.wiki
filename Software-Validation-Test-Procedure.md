@@ -66,7 +66,7 @@ Now the website is available through the `http://localhost:3000` path in your br
 ### Test #5 _(Tiffany)_
 **Purpose:** To test [REQ 23]<br>
 **Tools:** Node & npm, internet connection for downloading files and libraries, terminal, Chrome browser.<br>
-**Setup:** (Offline): Navigate to any email by clicking on it from the Inbox**<br>
+**Setup:** (Offline): Navigate to any email by clicking on it from the Inbox<br>
 | Step # | Method | Expected Result | Actual Result | PASS/FAIL | Comments |
 |--------|--------|-----------------|---------------|-----------|----------|
 | 1 | Click on the Reply button | A form will appear with "To", "CC", "Greeting", "Body" and "Closing" text fields |  |  |  |
@@ -75,7 +75,7 @@ Now the website is available through the `http://localhost:3000` path in your br
 ### Test #6 _(Tiffany)_
 **Purpose:** To test [REQ 29]<br>
 **Tools:** Node & npm, internet connection for downloading files and libraries, terminal, Chrome browser.<br>
-**Setup:** (Offline): Navigate to any email by clicking on it from the Inbox**<br>
+**Setup:** (Offline): Navigate to any email by clicking on it from the Inbox<br>
 | Step # | Method | Expected Result | Actual Result | PASS/FAIL | Comments |
 |--------|--------|-----------------|---------------|-----------|----------|
 | 1 | Click on the bottom-right corner of the body's textbox |  |  |  |  
