@@ -51,9 +51,9 @@ Now the website is available through the `http://localhost:3000` path in your br
 **Setup (Offline):**   
 | Step # | Method | Expected Result | Actual Result | PASS/FAIL | Comments |
 |--------|--------|-----------------|---------------|-----------|----------|
-| 1 | Login | List of 20 emails should be displayed on page 1 of Inbox | Coming Soon | Coming Soon | Coming Soon  |
-| 2 | Click on inbox at navigation bar from any page p | 20 emails should be displayed on page 1| Coming Soon | Coming Soon | Coming Soon  |
-| 3 | Click on pagination 2 at the bottom of Inbox Page | 5 emails should be displayed on the page | Coming Soon | Coming Soon | Coming Soon  |
+| 1 | Login | List of 20 emails should be displayed on page 1 of Inbox |  |  |   |
+| 2 | Click on inbox at navigation bar from any page p | 20 emails should be displayed on page 1|  |  |   |
+| 3 | Click on pagination 2 at the bottom of Inbox Page | 5 emails should be displayed on the page |  |  |   |
 
 ### Test #4 _(Bivash)_
 **Purpose:** To test [REQ 16]  
@@ -61,11 +61,11 @@ Now the website is available through the `http://localhost:3000` path in your br
 **Setup (Offline):**
 | Step # | Method | Expected Result | Actual Result | PASS/FAIL | Comments |
 |--------|--------|-----------------|---------------|-----------|----------|
-| 1 | Click on the delete button of the email with the subject "SVTP1" | Alert box should confirm if a user really want to delete the email | Coming Soon | Coming Soon | Coming Soon  |
-| 2 | Click on the OK button in the alert box | The email with the subject "SVTP1" should be deleted from the inbox | Coming Soon | Coming Soon | Coming Soon  |
-| 3 | Click on pagination 2 at the bottom of Inbox Page | 4 emails should be displayed on the page | Coming Soon | Coming Soon | Coming Soon  |
-| 4 | Favourite the email with subject "SVTP2" by clicking on the flag button | Flag button should change its colour to yellow | Coming Soon | Coming Soon | Coming Soon  |
-| 5 | Refresh the page | The favourite button should be yellow | Coming Soon | Coming Soon | Coming Soon  |
+| 1 | Click on the delete button of the email with the subject "SVTP1" | Alert box should confirm if a user really want to delete the email |  |  |   |
+| 2 | Click on the OK button in the alert box | The email with the subject "SVTP1" should be deleted from the inbox |  |  |   |
+| 3 | Click on pagination 2 at the bottom of Inbox Page | 4 emails should be displayed on the page |  |  |   |
+| 4 | Favourite the email with subject "SVTP2" by clicking on the flag button | Flag button should change its colour to yellow |  |  |   |
+| 5 | Refresh the page | The favourite button should be yellow |  |  |   |
 
 
 ### Test #5 _(Tiffany)_
