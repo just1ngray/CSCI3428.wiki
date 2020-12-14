@@ -112,8 +112,8 @@ Now the website is available through the `http://localhost:3000` path in your br
 
 | Step # | Method | Expected Result | Actual Result | PASS/FAIL | Comments |
 |--------|--------|-----------------|---------------|-----------|----------|
-| 1 | Check some checkboxes but not all of them. | Checked checkboxes should disappear. | Identical | PASS |  |
-| 2 | Scroll down to the send button. | A message should appear above the send button, suggesting the user to verify if all the checkboxes are checked. | Identical | PASS  |  |
+| 1 | Check some checkboxes but not all of them. | Checked checkboxes should disappear. | l | |  |
+| 2 | Scroll down to the send button. | A message should appear above the send button, suggesting the user to verify if all the checkboxes are checked. |  |  |  |
 
 ### Test #10 _(Jay)_
 **Purpose:** To test [REQ 51] <br>
@@ -122,8 +122,8 @@ Now the website is available through the `http://localhost:3000` path in your br
 
 | Step # | Method | Expected Result | Actual Result | PASS/FAIL | Comments |
 |--------|--------|-----------------|---------------|-----------|----------|
-| 1 | Check some checkboxes but not all of them. | Once checked, a checkbox disappears. | Identical | PASS  |  |
-| 2 | Scroll down to the send button. | A message is displayed above the Send button, prompting the user to check the first unchecked checkbox, starting from the top of the Compose page. | Identical  | PASS |  |
+| 1 | Check some checkboxes but not all of them. | Once checked, a checkbox disappears. |  |  |  |
+| 2 | Scroll down to the send button. | A message is displayed above the Send button, prompting the user to check the first unchecked checkbox, starting from the top of the Compose page. |   |  |  |
 
 ### Test #11 _(Jay)_
 **Purpose:** To test [REQ 52] <br>
@@ -132,4 +132,4 @@ Now the website is available through the `http://localhost:3000` path in your br
 
 | Step # | Method | Expected Result | Actual Result | PASS/FAIL | Comments |
 |--------|--------|-----------------|---------------|-----------|----------|
-| 1 | Click on any of the checkboxes.| Once checked, a checkbox disappears. |  Identical | PASS |  |
+| 1 | Click on any of the checkboxes.| Once checked, a checkbox disappears. |   |  |  |
