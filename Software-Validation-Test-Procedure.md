@@ -1,10 +1,3 @@
-# Temporary Section
-You should copy/paste this table for your tests
-| Step # | Method | Expected Result | Actual Result | PASS/FAIL | Comments |
-|--------|--------|-----------------|---------------|-----------|----------|
-| 1 | Method | Expected Result |  |  |  |
-***
-
 # Offline Setup
 Any test setup marked with (Offline) requires the user to first setup their development environment.
 1. Download, install, and run MongoDB (if you don't already have it) using any method available through the internet
